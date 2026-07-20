@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- #region local -->
+    <link rel="stylesheet"
+        href="..\HTML Pages\Brightspace_HTML_Template\_assets\thirdpartylib\bootstrap-4.3.1\css\bootstrap.min.css">
+    <link rel="stylesheet"
+        href="..\HTML Pages\Brightspace_HTML_Template\_assets\thirdpartylib\fontawesome-free-5.9.0-web\css\all.min.css">
+    <link rel="stylesheet" href="..\HTML Pages\Brightspace_HTML_Template\_assets\css\styles.min.css">
+    <link rel="stylesheet" href="..\HTML Pages\Brightspace_HTML_Template\_assets\css\custom.css">
+    <link rel="stylesheet" href="..\styles.css?random=076">
+    <!-- #endregion-->
+
+
+    <!-- <script src="https://kit.fontawesome.com/6c3b992de1.js" crossorigin="anonymous"></script> -->
+    <title>Identifying and Reading Scholarly Sources</title>
+    <link rel="stylesheet" href="https://s.brightspace.com/lib/fonts/0.6.1/fonts.css">
+    <script src="https://templates.lcs.brightspace.com/lib/assets/js/scripts.min.js" defer=""></script>
+    <style>
+        ul li,
+        li {
+            padding-bottom: 0rem;
+        }
+
+        h2,
+        .h2,
+        h3,
+        .h3,
+        h4,
+        .h4,
+        h5,
+        .h5,
+        h6,
+        .h6 {
+            text-align: left;
+        }
+
+        .mobile-label {
+            display: inline;
+            font-weight: bold;
+        }
+
+        @media (min-width: 992px) {
+
+            /* Larger than medium screens */
+            .mobile-label {
+                display: none;
+            }
+        }
+
+        /* Activity and Question styles */
+        .activity {
+            background-color: #e6f7ff;
+            border-left: 5px solid #1890ff;
+            padding: 1em;
+            margin: 1.5em 0;
+            border-radius: 4px;
+        }
+
+        .task {
+            /* background-color: #fffbe6;
+            border-left: 5px solid #ffc107; */
+            padding: 1em 1em 1em 2.5em;
+            margin: 1em 0 1em 1.5em;
+            border-radius: 4px;
+            position: relative;
+        }
+
+        .task::before {
+            content: "📋";
+            position: absolute;
+            left: 0.5em;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 1.5em;
+        }
+
+        .question {
+            background-color: #f5c9f0;
+            border-left: 5px solid #A02B93;
+            padding: 0.75em 1em;
+            margin: 1em 0;
+            border-radius: 4px;
+        }
+
+        .example {
+            background-color: #f0f0f0;
+            border: 2px solid #cccccc;
+            padding: 1em;
+            margin: 1.5em 0;
+            border-radius: 4px;
+        }
+
+        .important {
+            color: #DB2925;
+        }
+
+        .store-link {
+            height: 40px;
+            margin: 0.5em;
+        }
+
+        ul.square-box {
+            list-style-type: "\2610   ";
+        }
+
+        iframe {
+            max-width: 100%;
+        }
+    </style>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/luxon/3.5.0/luxon.min.js"
+        integrity="sha512-SN7iwxiJt9nFKiLayg3NjLItXPwRfBr4SQSIugMeBFrD4lIFJe1Z/exkTZYAg3Ul+AfZEGws2PQ+xSoaWfxRQQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</head>
+
+<body>
+    <div class="container-fluid" id="content">
+        <nav aria-label="Table of Contents" class="mb-4">
+            <h2 id="table-of-contents">Table of Contents</h2>
+            <ul id="toc-list">
+                <!-- TOC will be generated here -->
+            </ul>
+        </nav>
+        <div class="text-center"><button class="btn btn-primary" onclick="openAllAccordions()">Click here to expand all
+                sections</button><button class="btn btn-primary" onclick="closeAllAccordions()">Click here to close all
+                sections</button></div>
+        <h1>Identifying and Reading Scholarly Sources</h1>
+
+        <p><em>The questions here are to help you reflect on what you're reading and watching. You don't have to turn in these questions to Dr. Gibson</em></p>
+
+        <h2 id="types-of-sources">Types of sources</h2>
+        <p class="activity">Compare books, journal articles, and websites</p>
+        <div class="accordion">
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">Comparison of books, journal articles, and websites
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <p>Review this information from the <a
+                                href="https://libraryguides.quinnipiac.edu/c.php?g=1449194&p=10772085" target="_blank"
+                                rel="noopener noreferrer">Quinnipiac University Library</a></p>
+                        <iframe src="https://libraryguides.quinnipiac.edu/c.php?g=1449194&p=10772085" frameborder="0"
+                            width="100%" style="height: 90vh;"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="question">
+            Q1: What is one advantage of a journal article compared to a book?
+        </div>
+
+        <p class="activity">Compare scholarly and popular sources</p>
+
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/811q-efb8Cg?si=_WVnelS_ZyNzft3C"
+            title="YouTube video player" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        <p><em>For more information, see <a href="https://libraryguides.quinnipiac.edu/c.php?g=1449194&p=10770972"
+                    target="_blank" rel="noopener noreferrer">Popular, Trade, or Scholarly - Which is it?</a></em></p>
+
+        <div class="question">
+            Q2: In your own words, summarize the differences between scholarly and popular sources.
+        </div>
+
+        <h3 id="primary-secondary-scources">Primary vs Secondary Sources</h3>
+
+        <p class="activity">Distinguish between primary and secondary sources</p>
+
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/Xq0L1Rv6LDE?si=Ogm8ec77Ln2qje0w"
+            title="YouTube video player" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        <div class="question">
+            Q3: In your own words, summarize the differences between primary and secondary sources.
+        </div>
+
+        <h2 id="scholarly-sources">Scholarly sources</h2>
+        <h3 id="peer-review">Peer Review</h3>
+        <p class="activity">Describe peer review</p>
+
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/rOCQZ7QnoN0?si=hT9SGOXcW7zb2eNF"
+            title="YouTube video player" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        <p><em>For more information about peer review, see the Regis University library guide <a
+                    href="https://libguides.regis.edu/c.php?g=1293117&p=9749204" target="_blank"
+                    rel="noopener noreferrer">Peer Review</a></em></p>
+
+        <div class="question">
+            Q4: Describe the role of the following individuals in the peer review process
+            <ul>
+                <li>Editor:</li>
+                <li>Reviewer:</li>
+                <li>Author:</li>
+            </ul>
+        </div>
+
+        <div class="question">
+            Q5: How long might it take for an article to be published through the peer-review process?
+        </div>
+
+        <h3 id="articles-journals-databases">Articles, Journals, and Databases</h3>
+        <p class="activity">Distinguishing between articles, journals, and databases</p>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/OFFJe--wLpY?si=nAP9ChEV7NeAZt4L"
+            title="YouTube video player" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        <div class="question">
+            Q6: In your own words, define a "journal"
+        </div>
+
+        <div class="question">
+            Q7: In your own words, define a "database"
+        </div>
+
+        <div class="question">
+            Q8: Why would you need to use a database to find scholarly articles?
+        </div>
+
+        <h2 id="credible-sources">Credible sources</h2>
+
+        <p class="activity">Determine how to evaluate a source for credibility</p>
+        <iframe width="560" height="400" src="https://www.youtube.com/embed/PLTOVoHbH5c?si=3ZK2sB7pN9THiGPc"
+            title="YouTube video player" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        <div class="question">
+            Q9: What are three factors to consider when evaluating a source for credibility?
+        </div>
+
+        <div class="question">
+            Q10: Does an old publication date automatically mean a source is not credible? Why or why not?
+        </div>
+
+        <h2 id="identifying-sources">Identifying Sources</h2>
+        <p class="activity">Find a scholarly article and add it to your Zotero library</p>
+        <p><em>See Zotero Set-up for information about Zotero</em></p>
+
+        <h3 id="library-search">Library Search</h3>
+        <ul>
+            <li>Navigate to the library's LumenPlus search: <a href="https://libguides.regis.edu/library"
+                    target="_blank" rel="noopener noreferrer">https://libguides.regis.edu/library</a></li>
+            <li>Enter your search terms (e.g., use some of the keywords you included in your conference proposal)</li>
+            <li>Check the boxes "Full text" and "Scholarly (Peer Reviewed) Only"</li>
+            <li>Click "Search"</li>
+            <li>Find a research article from the results</li>
+        </ul>
+
+
+        <div class="accordion">
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">Reminders for using LumenPlus
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <iframe width="560" height="315"
+                            src="https://www.youtube.com/embed/YBSaCZo_N20?si=0-nHDA4HBXNHoooi"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        <ul>
+                            <li>Presentation slides from our library workshop: <a
+                                    href="https://worldclass.regis.edu/d2l/le/content/334765/viewContent/4837016/View"
+                                    target="_blank" rel="noopener noreferrer">DML 101: Introduction to Library
+                                    Research</a></li>
+                            <li>See the Library Guide: <a href="https://libguides.regis.edu/c.php?g=1293117&p=9748940"
+                                    target="_blank" rel="noopener noreferrer">How to Search for Sources</a></li>
+                        </ul>
+
+                    </div>
+                </div>
+            </div>
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">Keywords for Searching
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <iframe width="560" height="315"
+                            src="https://www.youtube.com/embed/1YfH1L6ZLzQ?si=zL64uz-URCntxN0o"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">Boolean Operators
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <iframe width="560" height="315"
+                            src="https://www.youtube.com/embed/NqLqEbFUKNk?si=-zgrW0eR4uW8sJIf"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    
+        <h3>PubMed</h3>
+        <p>Another good source for finding scholarly articles is <a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener noreferrer">PubMed</a></p>
+        <p>There is often a copy of the article available through the National Library of Medicine's database, even if you can't access the publisher's full-text version</p>
+
+        <h2 id="anatomy-of-scholarly-articles">Anatomy of a Scholarly Article</h2>
+        <p class="activity">Identify the different sections of a scholarly article</p>
+        <p><em>Tip: There are lots of questions related to this video. Pause and answer each as you go</em></p>
+        <iframe src="https://player.vimeo.com/video/384553280" width="560" height="400" frameborder="0"
+            allow="autoplay; fullscreen; picture-in-picture" allowfullscreen>
+        </iframe>
+        <p><em>For an interactive description of the sections of a journal article video the NCSU library tutorial <a
+                    href="https://www.lib.ncsu.edu/tutorials/scholarly-articles" target="_blank"
+                    rel="noopener noreferrer">https://www.lib.ncsu.edu/tutorials/scholarly-articles</a></em></p>
+
+        <div class="question">
+            Q11: What are typical features of a scholarly article's <u><strong>title</strong></u>?
+        </div>
+
+        <div class="question">
+            Q12: What information can you usually find about the <u><strong>author</strong></u> of a scholarly article?
+        </div>
+
+        <div class="question">
+            Q13: What is the purpose of the <u><strong>abstract</strong></u> of a scholarly article?
+        </div>
+
+        <div class="question">
+            Q14: What <u><strong>assumptions</strong></u> are made in the text of a scholarly article?
+        </div>
+
+        <div class="question">
+            Q15: What are the common sections in papers that have the <u><strong>"IMRaD"</strong></u> structure?
+        </div>
+
+        <div class="question">
+            Q16: In what section can you usually find the <u><strong>hypothesis</strong></u> of the article?
+        </div>
+
+        <div class="question">
+            Q17: What are some features of the <u><strong>methods</strong></u> section?
+        </div>
+
+        <div class="question">
+            Q18: What is the purpose of the <u><strong>results</strong></u> section?
+        </div>
+
+        <div class="question">
+            Q19: Where are the authors likely to discuss the <u><strong>importance of their findings</strong></u> and
+            how they relate to other research?
+        </div>
+
+        <div class="question">
+            Q20: Where can you find the <u><strong>sources</strong></u> that the authors cited in their article?
+        </div>
+
+        <h2 id="annotating-sources">Annotating Scholarly Articles</h2>
+        <p class="activity">Annotate your scholarly sources</p>
+        <p><em>For additional information about reading scholarly sources, I recommend <a
+                    href="https://parlormultimedia.com/writingspaces/wp-content/uploads/2021/03/Reading-Games.pdf"
+                    target="_blank" rel="noopener noreferrer">Reading Games: Strategies for Reading Scholarly
+                    Sources</a> by Karen Rosenberg. See especially the section "Strategies for Rhetorical Reading" on p.
+                213</em>
+        </p>
+
+        <p>Complete the following tasks for each source</p>
+        <p><em>You can either physically print articles and write directly on them. Or, you can annotated PDFs, including directly within Zotero or in other applications</em></p>
+        <div class="question">
+            <ul>
+                <li>Read the title again. Write above it one thing that you expect to learn in the article</li>
+                <li>Begin with the <u>Abstract</u>
+                    <ul>
+                        <li>Highlight or underline the main finding</li>
+                        <li>Circle one word that you don't understand. Look it up, and write the definition next to it
+                        </li>
+                    </ul>
+                </li>
+                <li>Go to the <u>Introduction</u> next
+                    <ul>
+                        <li>Read the first sentence. This usually tells you the big problem that the authors are trying
+                            to address. Circle the key topic.</li>
+                        <li>Scan the introduction until you find a phrase or phrases like "We hypothesized..." or "We
+                            predicted..." or "The main question was..." to let you know what the researchers expected.
+                            Highlight or underline these phrases.</li>
+                    </ul>
+                </li>
+                <li>Jump to the <u>Discussion</u> section
+                    <ul>
+                        <li>Read the first paragraph. Highlight or underline the main conclusion of the study.</li>
+                        <li>Find the "conclusion" section. This may or may not be labeled explicitly. If it's not
+                            labeled, it's probably the last paragraph or two of the discussion. To the side of the
+                            paragraph, summarize the main findings and importance of the study.</li>
+                    </ul>
+                </li>
+                <li>Return to the <u>Methods</u> section
+                    <ul>
+                        <li>Circle the part of the methods that tells you who was studied.
+                            <ul>
+                                <li>
+                                    Is this a study in humans? If so, what population?
+                                </li>
+                                <li>If not, what species did they use?</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    Scan the <u>Results</u> section
+                    <ul>
+                        <li>Write next to one figure what research question you think it answers.
+                            <ul>
+                                <li>A good place to find this is by looking at the first sentence of the figure caption.
+                                </li>
+                            </ul>
+                        </li>
+
+                    </ul>
+                </li>
+                <li>Scan back through the introduction and discussion sections. You should find examples of the
+                    researchers citing other's work. Circle two of these in-text citations and the corresponding
+                    <u>bibliography</u> entries that look like articles that you should review for your research
+                    project.
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <p>
+        <script>
+            document.addEventListener('DOMContentLoaded', function () {
+                // Add "Back to Table of Contents" link before each h2 or h3 (except the TOC itself and card titles)
+                var tocId = "table-of-contents";
+                // Add id to the TOC heading if not present
+                var tocHeading = document.querySelector('nav h2');
+                if (tocHeading && !tocHeading.id) {
+                    tocHeading.id = tocId;
+                }
+                // For each h2/h3 except the TOC heading and card titles, add a link before it
+                var headings = document.querySelectorAll('h2, h3');
+                headings.forEach(function (heading, idx) {
+                    // Skip if this heading is the TOC or is inside a card-title
+                    if (
+                        heading.id !== tocId &&
+                        !(heading.classList.contains('card-title') || (heading.parentElement && heading.parentElement.classList.contains('card-title')))
+                    ) {
+                        // Skip if previous sibling is an h2
+                        var prevElement = heading.previousElementSibling;
+                        if (prevElement && prevElement.tagName === 'H2') {
+                            return;
+                        }
+
+                        var link = document.createElement('a');
+                        link.href = '#' + tocId;
+                        link.className = 'back-to-toc';
+                        link.style = 'display:block; font-size:0.9em; margin-bottom:0.2em;';
+                        link.innerHTML = '<i class="fas fa-arrow-up"></i> Back to Table of Contents';
+                        heading.parentNode.insertBefore(link, heading);
+                    }
+                });
+
+                // --- TOC generation ---
+                // Only include h2/h3 not in card-title and not the TOC itself
+                var tocList = document.getElementById('toc-list');
+                var tocHeadings = Array.from(document.querySelectorAll('h2, h3')).filter(function (heading) {
+                    return (
+                        heading.id &&
+                        heading.id !== tocId &&
+                        !heading.classList.contains('card-title') &&
+                        !(heading.parentElement && heading.parentElement.classList.contains('card-title'))
+                    );
+                });
+                tocHeadings.forEach(function (heading) {
+                    var li = document.createElement('li');
+                    if (heading.tagName === 'H3') {
+                        li.style.marginLeft = '1.5em';
+                        li.style.fontSize = '0.95em';
+                    }
+                    var a = document.createElement('a');
+                    a.href = '#' + heading.id;
+                    a.textContent = heading.textContent.replace(/^\s*Task:\s*/i, ''); // Remove "Task:" prefix for clarity
+                    li.appendChild(a);
+                    tocList.appendChild(li);
+                });
+            });
+        </script>
+        <script>
+            function toggleAllAccordions() {
+                // Get the button element to scroll back to it
+                var buttonElement = document.querySelector('.btn.btn-primary');
+
+                // Get all accordion items and toggle their state
+                $('.accordion .collapse').collapse('toggle');
+
+                // Scroll back to the top of the page
+                if (buttonElement) {
+                    document.documentElement.scrollTop = 0;
+                }
+            }
+            function openAllAccordions() {
+                // Get the button element to scroll back to it
+                var buttonElement = document.querySelector('.btn.btn-primary');
+
+                // Get all accordion items and toggle their state
+                $('.accordion .collapse').collapse('show');
+
+                // Scroll back to the top of the page
+                if (buttonElement) {
+                    document.documentElement.scrollTop = 0;
+                }
+            }
+            function closeAllAccordions() {
+                // Get the button element to scroll back to it
+                var buttonElement = document.querySelector('.btn.btn-primary');
+
+                // Get all accordion items and toggle their state
+                $('.accordion .collapse').collapse('hide');
+
+                // Scroll back to the top of the page
+                if (buttonElement) {
+                    document.documentElement.scrollTop = 0;
+                }
+            }
+
+            // Folder path check logic (generalized for multiple inputs)
+            function checkFolderPath(inputId, feedbackId) {
+                var input = document.getElementById(inputId).value.trim();
+                // Remove leading/trailing single or double quotes
+                input = input.replace(/^['"]+|['"]+$/g, "");
+                var feedback = document.getElementById(feedbackId);
+                var windowsPattern = /^[a-zA-Z]:\\(?:[^\\\/:*?"<>|\r\n]+\\)*[^\\\/:*?"<>|\r\n]*$/;
+                var macPattern = /^\/Users\/[^\/]+(?:\/[^\/]+)*\/[^\/]+$/;
+                // Regex for cloud URLs (SharePoint, OneDrive, Google Drive, Dropbox, etc.)
+                var cloudPattern = /^(https?:\/\/)?([a-zA-Z0-9\-]+\.)?(sharepoint\.com|onedrive\.live\.com|drive\.google\.com|dropbox\.com|box\.com|icloud\.com|regis365-my\.sharepoint\.com)\/.+$/i;
+                if (windowsPattern.test(input)) {
+                    feedback.innerHTML = '<span style="color:green;">Looks like a valid Windows folder path!</span>';
+                } else if (macPattern.test(input)) {
+                    feedback.innerHTML = '<span style="color:green;">Looks like a valid Mac folder path!</span>';
+                } else if (cloudPattern.test(input)) {
+                    feedback.innerHTML = '<span style="color:green;">Looks like a valid cloud storage link!</span>';
+                } else if (input.length === 0) {
+                    feedback.innerHTML = '';
+                } else {
+                    feedback.innerHTML = '<span style="color:red;">This does not look like a typical Windows, Mac, or cloud storage path. Please double-check your entry.</span>';
+                }
+            }
+            function generateFileName() {
+                var first = document.getElementById('firstNameInput').value.trim();
+                var last = document.getElementById('lastNamesInput').value.trim();
+                if (!first || !last) {
+                    document.getElementById('generatedFileName').innerHTML = '<span style="color:red;">Please enter both your first name and last name(s).</span>';
+                    return;
+                }
+                // Remove spaces and special chars except hyphens/underscores from last names
+                var safeLast = last.replace(/[^a-zA-Z0-9_\-]/g, '');
+                var safeFirst = first.replace(/[^a-zA-Z0-9_\-]/g, '');
+                var fileName = `FYE250_TechLearning2.5_${safeLast}_${safeFirst}`;
+                document.getElementById('generatedFileName').textContent = fileName;
+            }
+        </script>
+    </p>
+
+    <!-- #region lcoal_js -->
+    <p>
+        <script
+            src="..\HTML Pages\Brightspace_HTML_Template\_assets\thirdpartylib\jquery\jquery-3.3.1.slim.min.js"></script>
+        <script src="..\HTML Pages\Brightspace_HTML_Template\_assets\thirdpartylib\popper-js\popper.min.js"></script>
+        <script
+            src="..\HTML Pages\Brightspace_HTML_Template\_assets\thirdpartylib\bootstrap-4.3.1\js\bootstrap.min.js"></script>
+    </p>
+    <p>
+        <script src="..\HTML Pages\Brightspace_HTML_Template\_assets\js\scripts.min.js"></script>
+    </p>
+    <!-- #endregion -->
+</body>
+
+</html>

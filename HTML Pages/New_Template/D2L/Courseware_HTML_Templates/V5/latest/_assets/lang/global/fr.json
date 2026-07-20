@@ -1,0 +1,156 @@
+{
+    "accordions": {
+        "instructionText": "Sélectionnez chaque élément pour en savoir plus.",
+        "openAllPanels": "Ouvrir tous les panneaux",
+        "closeAllPanels": "Fermer tous les panneaux"
+    },
+    "buttons": {
+        "checkAnswer": "Vérifier la réponse",
+        "copyCode": "Copier le code",
+        "copyCodeCopied": "Code copié",
+        "learnMore": "Apprendre encore plus",
+        "continueLearning": "Continuer à apprendre",
+        "revealCode": "Dévoiler le code"
+    },
+    "clickandreveal": {
+        "instructionText": "Select to learn more.",
+        "buttonText": "Learn More"
+    },
+    "dialogs": {
+        "close": "Fermer"
+    },
+    "fillabletable": {
+        "placeholder": "Tapez ici...",
+        "download": "Télécharger"
+    },
+    "flipcards": {
+        "instructionText": "Select each item to learn more.",
+        "flipText": "Flip"
+    },
+    "lists": {
+        "step": "Étape"
+    },
+    "tabs": {
+        "instructionText": "Choisissez chaque élément pour en savoir plus."
+    },
+    "tooltips": {
+        "newWindowTab": "ouvre dans une nouvelle fenêtre/onglet",
+        "downloadFile": "télécharger le fichier"
+    },
+    "interactives": {
+        "resetActivity": "Réinitialiser l'activité",
+        "thisOrThat": {
+            "instructionText": "Pour chacune des paires suivantes, sélectionnez la meilleure réponse:",
+            "optionText": {
+                "thisText": "Ce",
+                "thatText": "Cela"
+            }
+        },
+        "branching": {
+            "instructionText": "Pour chacun des scénarios suivants, sélectionnez la meilleure réponse:",
+            "nav": {
+                "back": "Retour",
+                "hint": "Indice"
+            },
+            "scoreText": "[[S]] sur [[T]]"
+        },
+        "quiz": {
+            "instructionText": "Choisissez la ou les réponses les plus appropriées pour la question ci-dessous. Les types de questions peuvent inclure : vrai/faux, choix multiple, sélectionnez toutes les réponses applicables et complétez les espaces vides. Pour les utilisateurs de clavier, utilisez le bouton de tabulation pour naviguer entre les options. Les cases à cocher et les boutons peuvent être activés à l'aide de la barre d'espace ou de la touche Entrée.",
+            "mcInstructionText": "Choisissez la réponse la plus appropriée.",
+            "msInstructionText": "Sélectionnez toutes les réponses applicables.",
+            "fitbInstructionText": "Complétez le(s) blanc(s) avec la réponse correcte. Les réponses peuvent comporter plus d'un mot. La casse n'est pas prise en compte.",
+            "mathInstructionText": "Complétez le(s) blanc(s) avec la réponse correcte. Les réponses seront au format numérique.",
+            "buttons": {
+                "start": "Commencer l'activité",
+                "hint": "Indice",
+                "previous": "Précédent",
+                "checkAnswer": "Vérifier la réponse",
+                "next": "Continuer",
+                "reset": "Réinitialiser l'activité"
+            },
+            "questionHeader": "Question ",
+            "scoreText": [
+                "Vouz avez obtenu ",
+                " point sur ",
+                " possible pour cette question."
+            ],
+            "feedbackHeader": "Commentaire:"
+        },
+        "matching": {
+            "instructionText": "Classez chaque élément dans la catégorie appropriée en faisant glisser l'option dans la zone de dépôt (pour les utilisateurs d'ordinateur) ou en sélectionnant l'option, puis en sélectionnant la zone de dépôt (pour les utilisateurs sur des écrans plus petits ou mobiles). Pour les utilisateurs de clavier uniquement, utilisez la touche de tabulation pour sélectionner une option dans la liste et utilisez la touche Entrée pour la sélectionner. Utilisez à nouveau la touche de tabulation pour sélectionner la zone de dépôt correcte, puis appuyez sur la touche Entrée pour placer l'option dans cette zone de dépôt. Sélectionnez une option et appuyez sur la touche Supprimer pour la remettre à sa position d'origine. Utilisez le bouton « Vérifier les réponses » pour obtenir vos résultats.",
+            "buttons": {
+                "start": "Commencer l'activité",
+                "reset": "Réinitialiser l'activité",
+                "checkAnswer": "Vérifier la réponse",
+                "continue": "Continuer"
+            },
+            "scoreText": [
+                "Vouz avez obtenu "
+            ],
+            "feedback": "Commentaire"
+        },
+        "relationshipMatrix": {
+            "instructionText": "Dans cette activité, vous êtes présenté avec une grille d'activité. Cliquez sur les cases fournies pour indiquer qu'une option de colonne s'applique à l'élément de la ligne. Si cela ne s'applique pas, laissez la case vide. Lorsque vous avez terminé l'activité, appuyez sur « Continuer » pour continuer. Les utilisateurs de clavier peuvent utiliser la touche de tabulation pour naviguer dans le tableau. Les cases à cocher et les boutons peuvent être activés à l'aide de la barre d'espace ou de la touche Entrée.",
+            "buttons": {
+                "start": "Commencer l'activité",
+                "reset": "Réinitialiser l'activité",
+                "checkAnswer": "Vérifier la réponse",
+                "continue": "Continuer"
+            },
+            "feedback": {
+                "correct": "Votre réponse était correcte.",
+                "incorrect": "Votre réponse était incorrecte."
+            },
+            "headings": {
+                "userAnswer": "Réponse de l'utilisateur",
+                "correctAnswer": "Réponse correcte"
+            }
+        },
+        "socratic": {
+            "buttons": {
+                "submit": "Soumettre la réponse",
+                "submitted": "Soumis",
+                "download": "Télécharger le rapport"
+            }
+        },
+        "tapMatch": {
+            "instructionText": "Associez les cartes.",
+            "modal": {
+                "title": "Réessayez!",
+                "text": "Pas tout à fait ! Réessayez."
+            },
+            "buttons": {
+                "start": "Commencer l'activité",
+                "reset": "Réinitialiser l'activité",
+                "continue": "Continuer"
+            }
+        },
+        "zapMatch": {
+            "instructionText": "Associez les éléments de la première ligne avec les éléments de la deuxième ligne.",
+            "firstRowError": {
+                "title": "Erreur",
+                "message": "Veuillez sélectionner une catégorie dans la première ligne avant de sélectionner des éléments dans la deuxième ligne."
+            },
+            "feedback": {
+                "title": "Commentaire"
+            },
+            "buttons": {
+                "reset": "Réinitialiser l'activité"
+            }
+        },
+        "hotspot": {
+            "instructionText": "Cliquez ou appuyez sur chaque point chaud, puis sélectionnez-le en cliquant ou en appuyant sur la touche Entrée. Certains points chauds peuvent fournir du contenu supplémentaire ou poser des questions de suivi.",
+            "buttons": {
+                "start": "Commencer l'activité",
+                "reset": "Réinitialiser l'activité",
+                "checkAnswer": "Vérifier la réponse",
+                "continue": "Continuer"
+            },
+            "viewed": "articles trouvés"
+        }
+    },
+    "video": {
+        "youtube": "Regarder sur YouTube",
+        "vimeo": "Regarder sur Vimeo"
+    }
+}

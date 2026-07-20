@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- #region local -->
+    <link rel="stylesheet"
+        href="..\HTML Pages\Brightspace_HTML_Template\_assets\thirdpartylib\bootstrap-4.3.1\css\bootstrap.min.css">
+    <link rel="stylesheet"
+        href="..\HTML Pages\Brightspace_HTML_Template\_assets\thirdpartylib\fontawesome-free-5.9.0-web\css\all.min.css">
+    <link rel="stylesheet" href="..\HTML Pages\Brightspace_HTML_Template\_assets\css\styles.min.css">
+    <link rel="stylesheet" href="..\HTML Pages\Brightspace_HTML_Template\_assets\css\custom.css">
+    <link rel="stylesheet" href="..\styles.css?random=076">
+    <!-- #endregion-->
+
+
+    <!-- <script src="https://kit.fontawesome.com/6c3b992de1.js" crossorigin="anonymous"></script> -->
+    <title>Zotero Setup</title>
+    <link rel="stylesheet" href="https://s.brightspace.com/lib/fonts/0.6.1/fonts.css">
+    <script src="https://templates.lcs.brightspace.com/lib/assets/js/scripts.min.js" defer=""></script>
+    <style>
+        ul li,
+        li {
+            padding-bottom: 0rem;
+        }
+
+        h2,
+        .h2,
+        h3,
+        .h3,
+        h4,
+        .h4,
+        h5,
+        .h5,
+        h6,
+        .h6 {
+            text-align: left;
+        }
+
+        .mobile-label {
+            display: inline;
+            font-weight: bold;
+        }
+
+        @media (min-width: 992px) {
+
+            /* Larger than medium screens */
+            .mobile-label {
+                display: none;
+            }
+        }
+
+        /* Activity and Question styles */
+        .activity {
+            background-color: #e6f7ff;
+            border-left: 5px solid #1890ff;
+            padding: 1em;
+            margin: 1.5em 0;
+            border-radius: 4px;
+        }
+
+        .task {
+            /* background-color: #fffbe6;
+            border-left: 5px solid #ffc107; */
+            padding: 1em 1em 1em 2.5em;
+            margin: 1em 0 1em 1.5em;
+            border-radius: 4px;
+            position: relative;
+        }
+
+        .task::before {
+            content: "📋";
+            position: absolute;
+            left: 0.5em;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 1.5em;
+        }
+
+        .question {
+            background-color: #f5c9f0;
+            border-left: 5px solid #A02B93;
+            padding: 0.75em 1em;
+            margin: 1em 0;
+            border-radius: 4px;
+        }
+
+        .example {
+            background-color: #f0f0f0;
+            border: 2px solid #cccccc;
+            padding: 1em;
+            margin: 1.5em 0;
+            border-radius: 4px;
+        }
+
+        .important {
+            color: #DB2925;
+        }
+
+        .store-link {
+            height: 40px;
+            margin: 0.5em;
+        }
+
+        ul.square-box {
+            list-style-type: "\2610   ";
+        }
+    </style>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/luxon/3.5.0/luxon.min.js"
+        integrity="sha512-SN7iwxiJt9nFKiLayg3NjLItXPwRfBr4SQSIugMeBFrD4lIFJe1Z/exkTZYAg3Ul+AfZEGws2PQ+xSoaWfxRQQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</head>
+
+<body>
+    <div class="container-fluid" id="content">
+        <nav aria-label="Table of Contents" class="mb-4">
+            <h2 id="table-of-contents">Table of Contents</h2>
+            <ul id="toc-list">
+                <!-- TOC will be generated here -->
+            </ul>
+        </nav>
+        <div class="text-center"><button class="btn btn-primary" onclick="openAllAccordions()">Click here to expand all
+                sections</button><button class="btn btn-primary" onclick="closeAllAccordions()">Click here to close all
+                sections</button></div>
+        <h1>Tech Learning: Zotero Setup</h1>
+        <p><em>Device info: This is an assignment that you should complete on a desktop, laptop, or tablet, not on a
+                phone. Talk with your instructor if you don't have easy access to one of these devices.
+                There are instructions written for Windows, Mac, and iPads. If you have another tablet or ChromeBook and
+                are having trouble figuring out the steps on your device, please reach out to your instructor for help.
+            </em></p>
+        <h2 id="why-use-reference-manager">Why Use a Reference Manager?</h2>
+        <p>Before we get into the details of using Zotero, let's talk about why you would even want to use it in the
+            first place</p>
+        <p>In this class, you're going to be writing a research paper in which you need to cite the sources that helped
+            you to build your evidence and argument.
+            This means you'll need to read many different sources, keep track of what you learned, and then be able to
+            cite these sources in your paper.
+        </p>
+        <p>A reference manager can help you with all of these steps. It's more organized than creating a series of
+            bookmarks or disjointed file downloads.
+            You can keep the files and notes all in one location. Plus, it can help you to generate in-text citations
+            and bibliographies in the correct format.
+        </p>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/lyzFoihpC4M?si=X07Nonyl8KL91KeJ"
+            title="YouTube video player" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        <div class="question">
+            Reflect. What's one reason why you might want to use a reference manager like Zotero for your projects?
+        </div>
+        <h2 id="setup-zotero">Set up Zotero</h2>
+        <h3 class="activity" id="task-create-account">Task: Create an Account</h3>
+        <ol>
+            <li>Go to <a href="https://www.zotero.org/user/login/" target="_blank"
+                    rel="noopener noreferrer">https://www.zotero.org/user/login/</a></li>
+            <li>Click "Register for free account"</li>
+            <li>Create a username, use your @regis.edu email address, and create a password</li>
+        </ol>
+        <div class="question">
+            Reflect. What's your Zotero username?
+        </div>
+        <p>Watch the following video which covers the steps of downloading Zotero, the connector, and creating an
+            account:</p>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/u4foVYzP30g?si=8wknUQCFf8Ej5IZn"
+            title="YouTube video player" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        <p>Using the Zotero application on your device will allow you to more effectively manage your references and
+            citations</p>
+        <h3 class="activity" id="task-install-zotero">Task: Install Zotero Application</h3>
+
+        <p>Before downloading Zotero, quit Microsoft Word. Zotero will add a plug-in to allow you to add citations, but
+            the program has to restart for you to be able to use it</p>
+
+        <ol>
+            <li>Go to <a href="https://www.zotero.org/download/" target="_blank"
+                    rel="noopener noreferrer">https://www.zotero.org/download/</a></li>
+            <li>On the left side, click the "Download" button
+                <ul>
+                    <li>Zotero should recognize your device type and provide the proper download link</li>
+                    <li>If it's not correct, though, you can click the "Other versions" link to find the right one for
+                        your device</li>
+                </ul>
+            </li>
+            <li>Follow the instructions to complete the installation</li>
+        </ol>
+
+        <p><em>See <a href="https://www.zotero.org/support/installation" target="_blank"
+                    rel="noopener noreferrer">Zotero Installation Support</a> if you need help</em></p>
+
+        <div class="question">
+            Reflect. Did you successfully install the Zotero application on your device?
+        </div>
+        <h3 class="activity" id="task-install-connector">Task: Install Zotero Connector</h3>
+        <p>The Zotero Connector is what's going to allow you to easily save sources from your web browser directly into
+            your Zotero library.</p>
+
+        <ol>
+            <li>On the same <a href="https://www.zotero.org/download/" target="_blank"
+                    rel="noopener noreferrer">Downloads page</a>, click the "Install xxx Connector" button for your
+                current browser
+                <ul>
+                    <li>If you want to download the connector for another browser, click the "Zotero Connectors for
+                        other browsers" link</li>
+                </ul>
+            </li>
+        </ol>
+
+        <div class="accordion">
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">If you're using Safari
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <p>If you are using Safari, you will need to enable the Zotero Connector in your Safari
+                            extensions after downloading it. You can do this by going to Safari → Settings → Extensions
+                            and then checking the box next to Zotero Connector.</p>
+                        <p><img src="./images/Zotero_safari_permission.png"
+                                alt="Screen capture of the Extensions settings in Safari, telling user to check box next to Zotero Connector">
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="question">
+            Reflect. What browser are you using, and did you successfully install the Zotero Connector for that browser?
+        </div>
+
+        <h3 id="bonus-zotero-mobile">Bonus: Zotero on Mobile</h3>
+        <p>You can also download the Zotero application for your phone and tablet. The iPad app is especially useful for
+            annotating sources</p>
+        <div id="mobile-download-links">
+            <a href="https://apps.apple.com/us/app/zotero/id1513554812">
+                <img class="store-link" src="images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg">
+            </a>
+            <a href="https://play.google.com/store/apps/details?id=org.zotero.android">
+                <img class="store-link" src="images/GetItOnGooglePlay_Badge_Web_color_English.png">
+            </a>
+        </div>
+
+
+        <h2 id="zotero-library">Zotero Library</h2>
+        <h3 class="activity" id="task-setup-syncing">Task: Set up syncing</h3>
+        <p>This will allow the items that you add through the connector to show up in your application, and for changes
+            to sync across devices</p>
+        <ol>
+            <li>Open Zotero on your Desktop</li>
+            <li>Open the settings
+                <ul>
+                    <li>Mac: Zotero -> Settings</li>
+                    <li>Windows: Edit -> Settings</li>
+                </ul>
+            </li>
+            <li>Navigate to the Sync tab</li>
+            <li>Enter your Zotero account information</li>
+            <li>Click on "Set up Syncing"</li>
+        </ol>
+
+        <p><strong>Watch this video for an overview of the Zotero Library</strong></p>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/QishJJtaHSM?si=QKSHhIMlibDLY588"
+            title="YouTube video player" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        <p>It will be up to you to decide how you want to organize your collection within Zotero. You can create
+            subcollections, add tags, and use notes to keep track of the items that you add over the course of the
+            semester</p>
+        <p>If you'd like help designing an organizational strategy, talk to a
+            librarian or your instructor likely has suggestions and would be willing to help you</p>
+
+        <div class="accordion">
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">Task: Set up your Zotero Library
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <ul class="square-box">
+                            <li>Navigate to "My Library" in Zotero</li>
+                            <li>Create a "New Collection"
+                                <ul>
+                                    <li>Click on the +folder icon <img src="images/zotero_new-collection.png"
+                                            alt="screenshot of the Zotero new collection icon"></li>
+                                    <li>OR click File -> New collection</li>
+                                </ul>
+                            </li>
+                            <li>
+                                Name your collection based on your research project
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <p style="margin-top: 20px;"><em>
+                You can access the Zotero Library through the Zotero application or online. The application is best, but
+                if you are away from your primary device, the Web Library is a good alternative
+            </em></p>
+        <div class="accordion">
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">Zotero Online
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <ul>
+                            <li><a href="https://www.zotero.org/user/login" target="_blank"
+                                    rel="noopener noreferrer">Zotero Login</a></li>
+                            <li>Then select "Web Library" from the menu bar at the top of the Zotero homepage</li>
+                        </ul>
+                        <p><img src="images/zotero_web-library.png"
+                                alt="screenshot of the Zotero menu bar with Web Library option highlighted"></p>
+                        <strong>Set up your Zotero Library</strong>
+                        <ul class="square-box">
+                            <li>Hover over "My Library"</li>
+                            <li>Create a "New Collection" by clicking the + icon <img
+                                    src="images/zotero_new-collection-web.png"
+                                    alt="screenshot of the Zotero web library with the new collection + icon highlighted">
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <h2 id="adding-sources">Adding Sources</h2>
+        <p><strong>Watch this video demonstrating the ways that you can add sources to your Zotero Library</strong></p>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/C1csGbkmhZs?si=hz64jkPFtJHjduiv"
+            title="YouTube video player" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        <h3 id="using-zotero-connector">Using the Zotero Connector</h3>
+        <p><em>Adapted from <a href="https://davidson.libguides.com/zotero/adding-sources" target="_blank"
+                    rel="noopener noreferrer">Davidson College Library Guide</a></em></p>
+
+        <p>Make sure you've installed the Zotero Connector and enabled it for your browser, if necessary</p>
+        <p>Once installed, the connector will appear as an icon in your browser toolbar. The icon will change depending
+            on the type of source</p>
+        <p style="text-align: center;"><img src="images/zotero_icons.png"
+                alt="Various Zotero icons. Icons will change based on your current webpage (i.e. an article in JSTOR will show the article icon)"
+                style="max-height: 200px;">
+        </p>
+        <p>One you are viewing a source in the web, to add it to Zotero...</p>
+        <ul>
+            <li>Open the Zotero desktop application (the one on your device)</li>
+            <li>Click on the Zotero icon in your browser toolbar</li>
+        </ul>
+
+        <p>Zotero will attempt to save relevant information about the source to your Zotero Library, such as</p>
+        <ul>
+            <li>Author name(s)</li>
+            <li>Item title</li>
+            <li>Page numbers</li>
+            <li>Journal title/volume, if applicable</li>
+            <li>URL</li>
+            <li class="important">PDF, if available</li>
+            <li>Tags and subject terms</li>
+        </ul>
+
+        <h3 id="importing-pdf">Importing a PDF</h3>
+        <p>If you've already downloaded a PDF from another source, you can add it to your Zotero library by dragging and
+            dropping the file into the appropriate collection.</p>
+        <p>You can also add a PDF by clicking "Add Attachment" and "Add a File"</p>
+
+        <h3 id="using-identifier">Using Identifier Information</h3>
+        <p>Many sources have unique identifiers, such as a DOI (Digital Object Identifier) or ISBN (International
+            Standard Book Number), which can be used to quickly locate and cite the source.</p>
+        <p>This is useful when you have a physical item, like a book</p>
+        <p>To add an object by identifier, click "Add Item by Identifier" and enter the DOI, ISBN, or other identifier.</p>
+
+        <div class="accordion">
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">Task: Add a web source to your Zotero Library
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <p>We're going to add an article to your Zotero library. This is an article about the relationship between sleep
+                            duration and GPA in first year college students</p>
+                        <ul class="square-box">
+                            <li>Navigate to the source: <a href="https://www.pnas.org/doi/10.1073/pnas.2209123120" target="_blank"
+                                    rel="noopener noreferrer">https://www.pnas.org/doi/10.1073/pnas.2209123120</a></li>
+                            <li>Open Zotero desktop application</li>
+                            <li>Click the Zotero connector icon in your browser toolbar</li>
+                            <li>Select the desired collection in the dropdown menu
+                                <ul>
+                                    <li><img src="images/zotero_add-source-web-connector.png"
+                                            alt="Screenshot of Zotero connector popup menu with FYE250 research folder selected"></li>
+                                </ul>
+                            </li>
+                        </ul>
+                        <p>Now, we're going to look at this source that we just added to Zotero and explore the information that Zotero
+                            saved about it.</p>
+                        <ul class="square-box">
+                            <li>In your Zotero library, navigate to this item (usually, Zotero will automatically highlight the most
+                                recent item you saved)</li>
+                            <li>Click once on the title of the article
+                                <ul>
+                                    <li>This should open the right-hand pane with detailed information about the source</li>
+                                </ul>
+                            </li>
+                            <li>Look at the Zotero fields to answer the questions about the article</li>
+                        </ul>
+                
+                        <div class="question">
+                            Reflect. What are the last names of the first two authors of this article?
+                        </div>
+                        <div class="question">
+                            Reflect. What is the title of the journal that this article was published in? (This is listed under
+                            "Publication")
+                        </div>
+                        <div class="question">
+                            Reflect. What is the volume and issue for this article?
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">Task: Import a PDF into your Zotero Library
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <ul class="square-box">
+                            <li>Download is PDF file: <a href="./images/Cook_SleepProfessionalAthletes.pdf"
+                                    download>Cook_SleepProfessionalAthletes.pdf</a>
+                                <ul>
+                                    <li>This is a review article about sleep in professional athletes</li>
+                                </ul>
+                            </li>
+                            <li>Drag the PDF file into your desired collection in Zotero
+                                <ul>
+                                    <li>Alternatively, you can click the "Add Attachment" button and select "Add a file"
+                                        <ul>
+                                            <li><img src="images/zotero_add-attachment-add-file.png"
+                                                    alt="Screenshot of Zotero add attachment menu"></li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li>Zotero will automatically try to extract metadata from the PDF and populate the item information</li>
+                            <li>Review the extracted information and add any missing details (authors, title, publication info, etc.)
+                            </li>
+                        </ul>
+                
+                        <div class="question">
+                            Reflect. What is the URL for this article that Zotero extracted from the PDF?
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">Task: Add a source using an identifier
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <ul class="square-box">
+                            <li>Click the "Add Item by Identifier" button (magic wand icon) in Zotero</li>
+                            <li>Copy and paste this ISBN-13 into the search tool
+                                <ul>
+                                    <li>978-1501144325</li>
+                                </ul>
+                            </li>
+                            <li>Press Enter</li>
+                        </ul>
+                
+                        <div class="question">
+                            Reflect. What is the title of this book?
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <h2 id="zotero-on-mobile-harvard">Zotero on Mobile</h2>
+        <p>For information about adding sources to Zotero on mobile devices, including tablets, visit
+            the <a href="https://guides.library.harvard.edu/zotero/mobile" target="_blank"
+                rel="noopener noreferrer">Harvard Library Guide</a></p>
+
+        <div id="references">
+            <h2 id="references-section">References</h2>
+            <p>The following libguides and references were used to help create these instructions, and/or are good
+                additional support resources</p>
+            <ul>
+                <li>Zotero Support: <a href="https://www.zotero.org/support/" target="_blank"
+                        rel="noopener noreferrer">https://www.zotero.org/support/</a>
+                    <ul>
+                        <li>Quick Start Guide: <a href="https://www.zotero.org/support/quick_start_guide"
+                                target="_blank"
+                                rel="noopener noreferrer">https://www.zotero.org/support/quick_start_guide</a></li>
+                    </ul>
+                </li>
+                <li>George Mason University:
+                    <ul>
+                        <li>YouTube Playlist: <a
+                                href="https://youtube.com/playlist?list=PLe9qOhmuk5R_TRtR7u1urj8DFksB1pODn&si=OAcfhGI1Lldym6o-"
+                                target="_blank"
+                                rel="noopener noreferrer">https://youtube.com/playlist?list=PLe9qOhmuk5R_TRtR7u1urj8DFksB1pODn&si=OAcfhGI1Lldym6o-</a>
+                        </li>
+                        <li>Quick Guide: <a
+                                href="http://library.gmu.edu/sites/default/files/common/tutorials/PDF-tutorials/zotero_quick_guide_accessible.pdf"
+                                target="_blank"
+                                rel="noopener noreferrer">http://library.gmu.edu/sites/default/files/common/tutorials/PDF-tutorials/zotero_quick_guide_accessible.pdf</a>
+                        </li>
+                    </ul>
+                </li>
+                <li>Davidson College Library: <a href="https://davidson.libguides.com/zotero" target="_blank"
+                        rel="noopener noreferrer">https://davidson.libguides.com/zotero</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <p>
+        <script>
+            document.addEventListener('DOMContentLoaded', function () {
+                // Add "Back to Table of Contents" link before each h2 or h3 (except the TOC itself and card titles)
+                var tocId = "table-of-contents";
+                // Add id to the TOC heading if not present
+                var tocHeading = document.querySelector('nav h2');
+                if (tocHeading && !tocHeading.id) {
+                    tocHeading.id = tocId;
+                }
+                // For each h2/h3 except the TOC heading and card titles, add a link before it
+                var headings = document.querySelectorAll('h2, h3');
+                headings.forEach(function (heading, idx) {
+                    // Skip if this heading is the TOC or is inside a card-title
+                    if (
+                        heading.id !== tocId &&
+                        !(heading.classList.contains('card-title') || (heading.parentElement && heading.parentElement.classList.contains('card-title')))
+                    ) {
+                        // Skip if previous sibling is an h2
+                        var prevElement = heading.previousElementSibling;
+                        if (prevElement && prevElement.tagName === 'H2') {
+                            return;
+                        }
+
+                        var link = document.createElement('a');
+                        link.href = '#' + tocId;
+                        link.className = 'back-to-toc';
+                        link.style = 'display:block; font-size:0.9em; margin-bottom:0.2em;';
+                        link.innerHTML = '<i class="fas fa-arrow-up"></i> Back to Table of Contents';
+                        heading.parentNode.insertBefore(link, heading);
+                    }
+                });
+
+                // --- TOC generation ---
+                // Only include h2/h3 not in card-title and not the TOC itself
+                var tocList = document.getElementById('toc-list');
+                var tocHeadings = Array.from(document.querySelectorAll('h2, h3')).filter(function (heading) {
+                    return (
+                        heading.id &&
+                        heading.id !== tocId &&
+                        !heading.classList.contains('card-title') &&
+                        !(heading.parentElement && heading.parentElement.classList.contains('card-title'))
+                    );
+                });
+                tocHeadings.forEach(function (heading) {
+                    var li = document.createElement('li');
+                    if (heading.tagName === 'H3') {
+                        li.style.marginLeft = '1.5em';
+                        li.style.fontSize = '0.95em';
+                    }
+                    var a = document.createElement('a');
+                    a.href = '#' + heading.id;
+                    a.textContent = heading.textContent.replace(/^\s*Task:\s*/i, ''); // Remove "Task:" prefix for clarity
+                    li.appendChild(a);
+                    tocList.appendChild(li);
+                });
+            });
+        </script>
+        <script>
+            function toggleAllAccordions() {
+                // Get the button element to scroll back to it
+                var buttonElement = document.querySelector('.btn.btn-primary');
+
+                // Get all accordion items and toggle their state
+                $('.accordion .collapse').collapse('toggle');
+
+                // Scroll back to the top of the page
+                if (buttonElement) {
+                    document.documentElement.scrollTop = 0;
+                }
+            }
+            function openAllAccordions() {
+                // Get the button element to scroll back to it
+                var buttonElement = document.querySelector('.btn.btn-primary');
+
+                // Get all accordion items and toggle their state
+                $('.accordion .collapse').collapse('show');
+
+                // Scroll back to the top of the page
+                if (buttonElement) {
+                    document.documentElement.scrollTop = 0;
+                }
+            }
+            function closeAllAccordions() {
+                // Get the button element to scroll back to it
+                var buttonElement = document.querySelector('.btn.btn-primary');
+
+                // Get all accordion items and toggle their state
+                $('.accordion .collapse').collapse('hide');
+
+                // Scroll back to the top of the page
+                if (buttonElement) {
+                    document.documentElement.scrollTop = 0;
+                }
+            }
+
+            // Folder path check logic (generalized for multiple inputs)
+            function checkFolderPath(inputId, feedbackId) {
+                var input = document.getElementById(inputId).value.trim();
+                // Remove leading/trailing single or double quotes
+                input = input.replace(/^['"]+|['"]+$/g, "");
+                var feedback = document.getElementById(feedbackId);
+                var windowsPattern = /^[a-zA-Z]:\\(?:[^\\\/:*?"<>|\r\n]+\\)*[^\\\/:*?"<>|\r\n]*$/;
+                var macPattern = /^\/Users\/[^\/]+(?:\/[^\/]+)*\/[^\/]+$/;
+                // Regex for cloud URLs (SharePoint, OneDrive, Google Drive, Dropbox, etc.)
+                var cloudPattern = /^(https?:\/\/)?([a-zA-Z0-9\-]+\.)?(sharepoint\.com|onedrive\.live\.com|drive\.google\.com|dropbox\.com|box\.com|icloud\.com|regis365-my\.sharepoint\.com)\/.+$/i;
+                if (windowsPattern.test(input)) {
+                    feedback.innerHTML = '<span style="color:green;">Looks like a valid Windows folder path!</span>';
+                } else if (macPattern.test(input)) {
+                    feedback.innerHTML = '<span style="color:green;">Looks like a valid Mac folder path!</span>';
+                } else if (cloudPattern.test(input)) {
+                    feedback.innerHTML = '<span style="color:green;">Looks like a valid cloud storage link!</span>';
+                } else if (input.length === 0) {
+                    feedback.innerHTML = '';
+                } else {
+                    feedback.innerHTML = '<span style="color:red;">This does not look like a typical Windows, Mac, or cloud storage path. Please double-check your entry.</span>';
+                }
+            }
+            function generateFileName() {
+                var first = document.getElementById('firstNameInput').value.trim();
+                var last = document.getElementById('lastNamesInput').value.trim();
+                if (!first || !last) {
+                    document.getElementById('generatedFileName').innerHTML = '<span style="color:red;">Please enter both your first name and last name(s).</span>';
+                    return;
+                }
+                // Remove spaces and special chars except hyphens/underscores from last names
+                var safeLast = last.replace(/[^a-zA-Z0-9_\-]/g, '');
+                var safeFirst = first.replace(/[^a-zA-Z0-9_\-]/g, '');
+                var fileName = `FYE250_TechLearning2.5_${safeLast}_${safeFirst}`;
+                document.getElementById('generatedFileName').textContent = fileName;
+            }
+        </script>
+    </p>
+
+    <!-- #region lcoal_js -->
+    <p>
+        <script
+            src="..\HTML Pages\Brightspace_HTML_Template\_assets\thirdpartylib\jquery\jquery-3.3.1.slim.min.js"></script>
+        <script src="..\HTML Pages\Brightspace_HTML_Template\_assets\thirdpartylib\popper-js\popper.min.js"></script>
+        <script
+            src="..\HTML Pages\Brightspace_HTML_Template\_assets\thirdpartylib\bootstrap-4.3.1\js\bootstrap.min.js"></script>
+    </p>
+    <p>
+        <script src="..\HTML Pages\Brightspace_HTML_Template\_assets\js\scripts.min.js"></script>
+    </p>
+    <!-- #endregion -->
+</body>
+
+</html>

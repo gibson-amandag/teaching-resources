@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- #region local -->
+    <link rel="stylesheet"
+        href="..\HTML Pages\Brightspace_HTML_Template\_assets\thirdpartylib\bootstrap-4.3.1\css\bootstrap.min.css">
+    <link rel="stylesheet"
+        href="..\HTML Pages\Brightspace_HTML_Template\_assets\thirdpartylib\fontawesome-free-5.9.0-web\css\all.min.css">
+    <link rel="stylesheet" href="..\HTML Pages\Brightspace_HTML_Template\_assets\css\styles.min.css">
+    <link rel="stylesheet" href="..\HTML Pages\Brightspace_HTML_Template\_assets\css\custom.css">
+    <link rel="stylesheet" href="..\styles.css?random=076">
+    <!-- #endregion-->
+
+
+    <!-- <script src="https://kit.fontawesome.com/6c3b992de1.js" crossorigin="anonymous"></script> -->
+    <title>Downloading and Managing Files</title>
+    <link rel="stylesheet" href="https://s.brightspace.com/lib/fonts/0.6.1/fonts.css">
+    <script src="https://templates.lcs.brightspace.com/lib/assets/js/scripts.min.js" defer=""></script>
+    <style>
+        ul li,
+        li {
+            padding-bottom: 0rem;
+        }
+
+        h2,
+        .h2,
+        h3,
+        .h3,
+        h4,
+        .h4,
+        h5,
+        .h5,
+        h6,
+        .h6 {
+            text-align: left;
+        }
+
+        .mobile-label {
+            display: inline;
+            font-weight: bold;
+        }
+
+        @media (min-width: 992px) {
+
+            /* Larger than medium screens */
+            .mobile-label {
+                display: none;
+            }
+        }
+
+        /* Activity and Question styles */
+        .activity {
+            background-color: #e6f7ff;
+            border-left: 5px solid #1890ff;
+            padding: 1em;
+            margin: 1.5em 0;
+            border-radius: 4px;
+        }
+
+        .task {
+            /* background-color: #fffbe6;
+            border-left: 5px solid #ffc107; */
+            padding: 1em 1em 1em 2.5em;
+            margin: 1em 0 1em 1.5em;
+            border-radius: 4px;
+            position: relative;
+        }
+
+        .task::before {
+            content: "📋";
+            position: absolute;
+            left: 0.5em;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 1.5em;
+        }
+
+        .question {
+            background-color: #f5c9f0;
+            border-left: 5px solid #A02B93;
+            padding: 0.75em 1em;
+            margin: 1em 0;
+            border-radius: 4px;
+        }
+
+        .example {
+            background-color: #f0f0f0;
+            border: 2px solid #cccccc;
+            padding: 1em;
+            margin: 1.5em 0;
+            border-radius: 4px;
+        }
+
+        .important {
+            color: #DB2925;
+        }
+    </style>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/luxon/3.5.0/luxon.min.js"
+        integrity="sha512-SN7iwxiJt9nFKiLayg3NjLItXPwRfBr4SQSIugMeBFrD4lIFJe1Z/exkTZYAg3Ul+AfZEGws2PQ+xSoaWfxRQQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</head>
+
+<body>
+    <div class="container-fluid" id="content">
+        <nav aria-label="Table of Contents" class="mb-4">
+            <h2 id="table-of-contents">Table of Contents</h2>
+            <ul>
+                <li><a href="#downloading-files">Downloading Files</a>
+                    <ul>
+                        <!-- <li><a href="#task-download-instructions">Task: Download the instructions</a></li> -->
+                        <li><a href="#folder-paths">Folder Paths</a>
+                            <ul>
+                                <!-- <li><a href="#task-identify-folder-path">Task: Identify the folder path of your downloaded instructions file</a></li> -->
+                            </ul>
+                        </li>
+                        <li><a href="#specifying-download-location">Specifying download location</a></li>
+                    </ul>
+                </li>
+                <li><a href="#moving-files">Moving Files</a>
+                    <ul>
+                        <!-- <li><a href="#task-move-instructions">Task: Move the instructions file</a></li> -->
+                    </ul>
+                </li>
+                <li><a href="#renaming-files">Renaming Files</a>
+                    <ul>
+                        <!-- <li><a href="#task-rename-instructions">Task: Rename the instructions file</a></li> -->
+                    </ul>
+                </li>
+                <li><a href="#convert-to-pdf">Convert to a PDF</a>
+                    <ul>
+                        <!-- <li><a href="#task-convert-pdf">Task: Convert your renamed instructions file to a PDF</a></li>
+                        <li><a href="#task-submit-worldclass">Task: Submit to WorldClass</a></li> -->
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+        <div class="text-center"><button class="btn btn-primary" onclick="openAllAccordions()">Click here to expand all
+                sections</button><button class="btn btn-primary" onclick="closeAllAccordions()">Click here to close all
+                sections</button></div>
+        <h1>Downloading, Moving, and Naming Files</h1>
+        <h2 id="downloading-files">Downloading Files</h2>
+        <p>
+            <strong>Downloading</strong> means saving a file from the internet or a website (like WorldClass) onto your
+            own device. For example, when you click a link to get a Word document, you are downloading it to your
+            computer, tablet, or phone.
+        </p>
+        <p>
+            <strong>Uploading</strong> is the opposite: it means sending a file from your device up to a website or
+            online system. For example, when you finish your assignment and submit your document back to WorldClass, you
+            are uploading it from your device to the course site.
+        </p>
+        <h3>Downloading from WorldClass</h3>
+        <p>For most of Dr. Gibson's assignments, you'll need to download instruction files directly from WorldClass. Don't just copy and paste the instructions.</p>
+        <p>Click the "cloud" icon <img src="./images/cloud-download.png" alt="Cloud download icon"> to download the
+                instruction Word document to your device</p>
+        <h3 id="folder-paths">Folder Paths</h3>
+        <p>
+            You’re probably quite familiar with downloading documents to your device. What you may not always consider
+            is <em><strong>where</strong></em> your downloaded documents get saved on
+            your device, and whether
+            this should be the file’s permanent home on your device.
+        </p>
+        <p>
+            A folder path is like the address to find a file. The file doesn't get downloaded "to" Word, or Pages, or
+            Finder.
+            It gets downloaded to a specific location on your device, which is represented by a folder path.
+        <div class="example">
+            <strong>Example folder paths:</strong>
+            <br>
+            <code>C:\Users\YourName\Downloads\Document.pdf</code> (on Windows)
+            <br>
+            <code>/Users/YourName/Downloads/Document.pdf</code> (on Mac)
+        </div>
+        </p>
+        <p>
+            You can check the folder path of files in many different ways. Use the dropdown sections below to find out
+            how to identify the folder path on your device, with the programs that you normally use
+        </p>
+
+        <h5 id="from-browser-download-manager">From your browser's download manager</h5>
+        <div class="accordion">
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">Chrome
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <p>
+                            When you download a file, there’s a “recent downloads” button that appears in the toolbar.
+                            You can then see the files you’ve downloaded. If you click the folder icon, it will take you
+                            to that file in your device’s browser:
+                        </p>
+                        <p>Then, go back to the steps above to find the folder path after locating the file in the file
+                            system.</p>
+                        <p><img src="./images/Chrome_showInFinder.png"
+                                alt="Screenshot of Chrome showing the 'Downloads' button, and hovering over the most recent file to reveal a folder icon and the tool tip 'Show in Finder'">
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">Safari
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <p>In Safari, a downloads button appears in the toolbar. If you right click on the file, one of
+                            the options is “Show in Finder” – on Windows this probably “Show in File Explorer”</p>
+                        <p>Then, go back to the steps above to find the folder path after locating the file in the file
+                            system.</p>
+                        <p><img src="./images/Safari_showInFinder.png"
+                                alt="Screenshot of Safari showing the 'Downloads' button, and right clicking on the most recent file to reveal the option 'Show in Finder'">
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">Microsoft Edge
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <p>Microsoft Edge has a download icon that appears after a download. When you hover over the
+                            file name, there’s a folder icon that will take you to the file in the saved folder</p>
+                        <p>Then, go back to the steps above to find the folder path after locating the file in the file
+                            system.</p>
+                        <p><img src="./images/Edge_showInFinder.png"
+                                alt="Screenshot of Microsoft Edge showing the 'Downloads' button, and hovering over the most recent file to reveal a folder icon">
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <h5 id="in-microsoft-word">In Microsoft Word</h5>
+        <div class="accordion">
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">Word on a Windows device
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <p>
+                            If you've already got a document open in Word, you can find the file path where it's saved.
+                        </p>
+                        <ul>
+                            <li>Go to File > Info</li>
+                        </ul>
+                        <p>From there, you can find a simplified version of the path, along with buttons to copy the
+                            path or open the file location</p>
+                        <p><img src="./images/Word_Windows_Info.png"
+                                alt="Screenshot of Word on Windows showing the Info page with file path options"></p>
+                    </div>
+                </div>
+            </div>
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">Word on a Mac laptop
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <p>If you've already got a document open in Word, you can find the file path where it's saved.
+                        </p>
+                        <ul>
+                            <li>File > Properties</li>
+                        </ul>
+                        <p>Look for the "Location:" section to find your file path</p>
+                        <p>
+                            <img src="./images/Word_Mac_Properties.png"
+                                alt="Screenshot of Word on Mac showing the Properties window with file location"
+                                style="max-width:300px; width:100%; height:auto;">
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">Word on an iPad
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <p>If you've already got a document open in Word, you can find the file path where it's saved.
+                        </p>
+                        <ul>
+                            <li>Click on the downward arrow by the file name</li>
+                        </ul>
+                        <p>Look for the text by the folder icon to find the path</p>
+                        <p><img src="./images/Word_iPad_Location.png"
+                                alt="Screenshot of Word on iPad showing the file path next to the folder icon"
+                                style="max-height:600px; width:auto;"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <h5 id="in-device-file-system">In your device's file system</h5>
+        <div class="accordion">
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">Windows
+                    </h2>
+                </div>
+                <div class="collapse show windows">
+                    <div class="card-body">
+                        <p>Open your File Explorer</p>
+                        <p><strong style="text-decoration: underline;">If you know where the file is located...</strong></p>
+                        <p>Navigate to the folder where the file is saved</p>
+                        <p><strong>Copy File Path</strong></p>
+                        <ul>
+                            <li>Right-click on the file</li>
+                            <li>Select "Copy as path"</li>
+                        </ul>
+                        <p><strong style="text-decoration: underline;">If you aren't sure where the file is located...</strong></p>
+                        <p>You likely have a "Home" area that displays recent files. You can sort files by date created
+                            or modified to help find the newest files</p>
+                        <p>To then go to the folder for a file you found in the "Home" area, right-click (two-finger click on a touchpad) on the file and select "Open File Location" to
+                            </p>
+                        <p>You can see the folder path in the address bar at the top of the File Explorer window.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">Mac
+                    </h2>
+                </div>
+                <div class="collapse show macos">
+                    <div class="card-body">
+                        <p>Open your Finder application</p>
+                        <p><strong style="text-decoration: underline;">If you know where the file is located...</strong></p>
+                        <p>Navigate to the folder where the file is saved</p>
+                        <p><strong>Copy File Path</strong></p>
+                        <ul>
+                            <li>Right-click on the file while holding the Option key</li>
+                            <li>Select "Copy [file name] as Pathname"</li>
+                        </ul>
+                        <p><strong style="text-decoration: underline;">If you aren't sure where the file is located...</strong></p>
+                        <p>You likely have a "Recents" area that displays recent files. You can sort files by date
+                            created or modified to help find the newest files</p>
+                        <p>To then go to the folder for a file you found in the "Recents" area, right-click (two-finger click on a touchpad) on the file and select "Show in Enclosing
+                            Folder"</p>
+                        <p><img src="./images/Mac_ShowInEnclosing.png"
+                                alt="Screenshot displaying the 'Show in Enclosing Folder' option in Finder"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Folder path entry area -->
+        <div class="task">
+            <label for="folderPathInput"><strong>Check a folder path of a file:</strong></label>
+            <input type="text" id="folderPathInput" class="form-control" style="margin: 0.5em 0; max-width: 500px;"
+                placeholder="e.g. C:\Users\YourName\Downloads\Document.docx or /Users/YourName/Downloads/Document.docx">
+            <button type="button" class="btn btn-primary"
+                onclick="checkFolderPath('folderPathInput','folderPathFeedback')">Check Path</button>
+            <div id="folderPathFeedback" style="margin-top:0.5em;"></div>
+        </div>
+
+        <h3 id="specifying-download-location">Specifying download location</h3>
+        <p>
+            You’re likely downloading a lot of files for your classes. If they all land in your downloads folder with no
+            further organization, you may even find yourself downloading the same file over and over again from
+            WorldClass.
+        </p>
+        <p>
+            For me, if I save a file to my downloads folder, I’m never going to take the time to move it later. But, if
+            I have to decide where the downloaded file gets saved from the start, my files are much more organized.
+        </p>
+        <p>
+            Most browsers will let you change a setting so that you get asked where to save the file when you try to
+            download it.
+        </p>
+        <p class="activity">Optional step: Set your preferred browser to ask you where you'd like to save each
+            downloaded file</p>
+        <div class="accordion">
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">Chrome
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <p><strong>Instructions:</strong> <a
+                                href="https://support.google.com/chrome/answer/95759?hl=en&co=GENIE.Platform%3DDesktop#zippy=%2Cdefault-download-locations%2Cchange-download-locations"
+                                target="_blank" rel="noopener">Chrome Help: Change download locations</a></p>
+                        <ul>
+                            <li>Open Chrome, at the top right, click More → Settings → Downloads</li>
+                            <li>Adjust your download settings
+                                <ul>
+                                    <li>Turn on <strong>Ask where to save each file before downloading</strong></li>
+                                </ul>
+                            </li>
+                        </ul>
+                        <p><img src="./images/Chrome_downloads.png"
+                                alt="Screenshot of Chrome settings page with Downloads page selected, and 'Ask where to save each file before downloading' option highlighted and turned on">
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">Chrome on an iPad
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <p>For Chrome on an iPad, I haven’t found how to have it ask the download location, but after
+                            you download the file, you can click the “open in” button, select OneDrive, and then specify
+                            where you’d like to save the file</p>
+                        <p>
+                            <img src="./images/iPad_openIn.png"
+                                alt="Screenshot of an iPad download, with 'OPEN IN' selected and OneDrive displayed as an icon"
+                                style="max-width:350px; width:100%; height:auto;" />
+                            <img src="./images/iPad_uploadHere.png"
+                                alt="Screenshot of an iPad showing OneDrive folder structure to save a file"
+                                style="max-height:300px; width:auto;" />
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">Safari
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <p>Click "Safari" in your top menu bar, then select "Settings"</p>
+                        <p>Under "General" tab, for "File Download Location:", select "Ask for each download"</p>
+                        <p>
+                            <img src="./images/Safari_Downloads.png"
+                                alt="Screenshot of Safari settings with 'File Download Location' dropdown expanded and 'Ask for each download' option selected" />
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">Microsoft Edge
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <p><strong>Instructions:</strong> <a
+                                href="https://support.microsoft.com/en-us/microsoft-edge/change-the-downloads-folder-location-in-microsoft-edge-4049e93b-0ef6-e44f-aca0-7d5f37a39294"
+                                target="_blank" rel="noopener">Microsoft Edge Help: Change download locations</a></p>
+                        <ul>
+                            <li>Open Microsoft Edge, select "Settings and more..." > Settings</li>
+                            <li>Select Downloads, then in Location area, select change</li>
+                            <li>Set to ask where to save each file before downloading</li>
+                        </ul>
+                        <p><img src="./images/Edge_downloads.png"
+                                alt="Screenshot of Microsoft Edge settings page with Downloads page selected, and 'Ask where to save each file before downloading' option highlighted and turned on">
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <h2 id="moving-files">Moving Files</h2>
+        <p>
+            Once you’ve got a file in your <code>Downloads</code> folder, or another location, you can move it to a
+            different folder.
+            Note, below I’ll give some ways to move in different systems, but there are MANY different ways that you
+            could
+            accomplish this.
+        </p>
+        <h5 id="move-in-device-file-browser">Within your device file browser</h5>
+        <div class="accordion">
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">Windows
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <p class="important">Note: To move a file in the browser on Windows, you must first close the file in Word or any other program that might be using it.</p>
+                        <ul>
+                            <li>Open File Explorer</li>
+                            <li>Navigate to current file location</li>
+                            <li>Right-click on File Explorer icon, select “New File Explorer Window”</li>
+                            <li>Navigate to where you want to move the file</li>
+                            <li>Click and drag the file from its current location to the new location</li>
+                        </ul>
+                        <p>Though the below was recorded on a Mac device, the process is similar</p>
+                        <video controls style="max-width:100%; height:auto;" aria-label="Screen recording showing how to move a file">
+                            <source src="./images/MoveFile_Mac.mov" type="video/quicktime">
+                            <source src="./images/MoveFile_Mac.mov" type="video/mp4">
+                            Your browser does not support the video tag. <a href="./images/MoveFile_Mac.mov" target="_blank">Download video</a>
+                        </video>
+                        <p class="sr-only">Screen recording showing how to move a file: The video demonstrates opening two file windows, locating the file in the current folder, and dragging it to a new folder.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">Mac
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <p class="important">Note: To move a file in the browser on Mac, you should first close the file in Word or any other program that might be using it.</p>
+                        <ul>
+                            <li>Open Finder</li>
+                            <li>Navigate to the current file location</li>
+                            <li>Right-click on the Finder icon, and select “New Finder Window”</li>
+                            <li>Navigate to where you want to move the file</li>
+                            <li>Click and drag the file from its current location to the new location</li>
+                        </ul>
+                        <video controls style="max-width:100%; height:auto;" aria-label="Screen recording showing how to move a file">
+                            <source src="./images/MoveFile_Mac.mov" type="video/quicktime">
+                            <source src="./images/MoveFile_Mac.mov" type="video/mp4">
+                            Your browser does not support the video tag. <a href="./images/MoveFile_Mac.mov" target="_blank">Download video</a>
+                        </video>
+                        <p class="sr-only">Screen recording showing how to move a file: The video demonstrates opening two file windows, locating the file in the current folder, and dragging it to a new folder.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">iPad
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <ul>
+                            <li>In the file system, long-press on the file you want to move</li>
+                            <li>Select the “move” folder icon</li>
+                            <li>Navigate through system options to select the desired location (be sure that OneDrive is a toggled on location within Files if you’d like to save it there)</li>
+                            <li>Click “move” or “copy” (depending on if it’s a local file to local, or local to cloud)</li>
+                        </ul>
+                        <p>
+                            <img src="./images/MoveFile_iPad.PNG" alt="Screenshot of iPad file system showing the 'Move' option after long-pressing a file"
+                                style="max-width:250px; width:100%; height:auto;" />
+                            <img src="./images/MoveFile_iPad2.PNG" alt="Screenshot of iPad after pressing 'Move' showing OneDrive Regis under locations"
+                                style="max-width:300px; width:auto;" />
+                            <img src="./images/MoveFile_iPad3.PNG" alt="Screenshot of iPad after selecting OneDrive, showing the desired folder system, with the 'Copy' button in the top right"
+                                style="max-height:300px; width:auto;" />
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <h5 id="move-in-microsoft-word">Within Microsoft Word</h5>
+        <div class="accordion">
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">On a laptop (Windows or Mac)
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <ul>
+                            <li>Click on the arrow by the file name</li>
+                            <li>Click on the “Place”</li>
+                            <li>Select one of the offered files, or click “more”</li>
+                            <li>Navigate to desired location and click “Move”</li>
+                        </ul>
+                        <video controls style="max-width:100%; max-height:700px; height:auto;" aria-label="Screen recording showing how to move a file in Microsoft Word">
+                            <source src="./images/Word_ChangeLocation.mov" type="video/quicktime">
+                            <source src="./images/Word_ChangeLocation.mov" type="video/mp4">
+                            Your browser does not support the video tag. <a href="./images/Word_ChangeLocation.mov" target="_blank">Download video</a>
+                        </video>
+                        <p class="sr-only">Screen recording showing how to move a file in Microsoft Word: The video demonstrates clicking the arrow by the file name, choosing a new location, and moving the file.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">On an iPad
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <ul>
+                            <li>Click the blue arrow by the file name</li>
+                            <li>Click “Share”, then click the “Location” row to specify a specific folder</li>
+                            <li>Select the folder in OneDrive where you want to save the file</li>
+                        </ul>
+                        <p>
+                            <img src="./images/Word_iPad_moveFile.png" alt="Screenshot of Word on iPad showing the file drop down with Share under File Actions"/>
+                            <img src="./images/Word_iPad_moveFile2.png" alt="Screenshot of Word on iPad showing the OneDrive navigation with 'Choose' button in the top right"
+                                style="max-width:400px; width:auto;" />
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <h2 id="renaming-files">Renaming Files</h2>
+        <p>
+            Sometimes you’ll need to change the name of the downloaded file. It may not be descriptive enough for your
+            file system. Or, you may need to share or upload the file so others can access it and know that it’s your
+            draft.
+        </p>
+        
+        <p>Again, there are many different ways that you can rename file depending on your device and the type of file
+            that you’re working with.</p>
+        <h5 id="rename-in-microsoft-word">Within Microsoft Word</h5>
+        <div class="accordion">
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">In Microsoft Word
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <p></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <h5 id="rename-in-device-file-browser">Within your device file browser</h5>
+        <div class="accordion">
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">Right-click (or two-finger click) method
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <p class="important">To rename within your browser, you must first close the file in Word</p>
+                        <p>In your file browser (Finder, File Explorer, or Files app on iPad), right-click on the file and select “Rename”</p>
+                        <video controls style="max-width:100%; height:auto;" aria-label="Screen recording showing how to rename a file using right-click">
+                            <source src="./images/RightClick_Rename.mov" type="video/quicktime">
+                            <source src="./images/RightClick_Rename.mov" type="video/mp4">
+                            Your browser does not support the video tag. <a href="./images/RightClick_Rename.mov" target="_blank">Download video</a>
+                        </video>
+                        <p class="sr-only">Screen recording showing how to rename a file using right-click: The video demonstrates right-clicking on a file, selecting "Rename," and entering a new file name.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">Slow double-click method
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <p class="important">To rename within your browser, you must first close the file in Word</p>
+                        <p>Click once on the file name, wait a few seconds, and then click on the name again, then type the new name</p>
+                        <video controls style="max-width:100%; height:auto;" aria-label="Screen recording showing how to rename a file using slow double-click">
+                            <source src="./images/SlowDoubleClick_Rename.mov" type="video/quicktime">
+                            <source src="./images/SlowDoubleClick_Rename.mov" type="video/mp4">
+                            Your browser does not support the video tag. <a href="./images/SlowDoubleClick_Rename.mov" target="_blank">Download video</a>
+                        </video>
+                        <p class="sr-only">Screen recording showing how to rename a file using slow double-click: The video demonstrates clicking once on a file name, waiting, clicking again, and entering a new file name.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <h2 id="convert-to-pdf">Convert to a PDF</h2>
+        <p>
+            In many cases, you may be required to submit your assignments as PDF files. PDFs are great because they
+            preserve the formatting of your document across different devices and platforms. They also preview better in
+            WorldClass when grading the Word docs
+        </p>
+        <div class="accordion">
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">Microsoft Word
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <p>“File” → “save a copy”/”save as” and change the file type to PDF</p>
+                    </div>
+                </div>
+            </div>
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">Pages
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <p>File → “Export to” → PDF</p>
+                    </div>
+                </div>
+            </div>
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">Google Docs
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <p>File → “Download” → PDF document</p>
+                    </div>
+                </div>
+            </div>
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">Print to PDF
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <p>Most devices have a "print to PDF" option</p>
+                        <ul>
+                            <li>
+                                On Windows, this is usually a “printer” to select
+                            </li>
+                            <li>
+                                On Mac, the print dialog shows a “PDF” option at the bottom of the screen
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">Google Photos
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <p>Lift up on photo, find "Print," click on the arrow, select "Save as PDF"</p>
+                    </div>
+                </div>
+            </div>
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">Apple Photos
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <p>Click “share” button on photo, scroll down to “print,” within the print dialog, click “share,” then select “save to files”</p>
+                    </div>
+                </div>
+            </div>
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">Scan to PDF from phone
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <p>There are many different apps that can use your phone camera to "scan" a series of pages and create a PDF</p>
+                        <ul>
+                            <li><a href="https://www.adobe.com/acrobat/mobile/scanner-app.html" target="_blank" rel="noopener noreferrer">Adobe Scanner App</a></li>
+                            <li>Microsoft M365 Copilot app <a href="https://support.microsoft.com/en-us/office/actions-in-the-microsoft-365-copilot-app-for-ios-de44b0d2-7411-4982-b061-4cc60baa065e#ID0EDJBD" target="_blank" rel="noopener noreferrer">Apple iOS</a> or <a href="https://support.microsoft.com/en-us/office/actions-in-the-microsoft-365-copilot-app-for-android-e34c2a60-be3e-4263-8f0a-c530db5361ab#ID0EDJBD" target="_blank" rel="noopener noreferrer">Android</a></li>
+                            <li>See a <a href="https://www.nytimes.com/wirecutter/reviews/best-mobile-scanning-apps/" target="_blank" rel="noopener noreferrer">Wirecutter Review</a> for other possible options, or search Google</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <p>
+        <script>
+            document.addEventListener('DOMContentLoaded', function () {
+                // Add "Back to Table of Contents" link before each h2 or h3 (except the TOC itself and card titles)
+                var tocId = "table-of-contents";
+                // Add id to the TOC heading if not present
+                var tocHeading = document.querySelector('nav h2');
+                if (tocHeading && !tocHeading.id) {
+                    tocHeading.id = tocId;
+                }
+                // For each h2/h3 except the TOC heading and card titles, add a link before it
+                var headings = document.querySelectorAll('h2, h3');
+                headings.forEach(function (heading, idx) {
+                    // Skip if this heading is the TOC or is inside a card-title
+                    if (
+                        heading.id !== tocId &&
+                        !(heading.classList.contains('card-title') || (heading.parentElement && heading.parentElement.classList.contains('card-title')))
+                    ) {
+                        // Skip the first two h2/h3 (Table of Contents and main page title)
+                        if (idx <= 2) return;
+                        var link = document.createElement('a');
+                        link.href = '#' + tocId;
+                        link.className = 'back-to-toc';
+                        link.style = 'display:block; font-size:0.9em; margin-bottom:0.2em;';
+                        link.innerHTML = '<i class="fas fa-arrow-up"></i> Back to Table of Contents';
+                        heading.parentNode.insertBefore(link, heading);
+                    }
+                });
+            });
+        </script>
+        <script>
+            function toggleAllAccordions() {
+                // Get the button element to scroll back to it
+                var buttonElement = document.querySelector('.btn.btn-primary');
+
+                // Get all accordion items and toggle their state
+                $('.accordion .collapse').collapse('toggle');
+
+                // Scroll back to the top of the page
+                if (buttonElement) {
+                    document.documentElement.scrollTop = 0;
+                }
+            }
+            function openAllAccordions() {
+                // Get the button element to scroll back to it
+                var buttonElement = document.querySelector('.btn.btn-primary');
+
+                // Get all accordion items and toggle their state
+                $('.accordion .collapse').collapse('show');
+
+                // Scroll back to the top of the page
+                if (buttonElement) {
+                    document.documentElement.scrollTop = 0;
+                }
+            }
+            function closeAllAccordions() {
+                // Get the button element to scroll back to it
+                var buttonElement = document.querySelector('.btn.btn-primary');
+
+                // Get all accordion items and toggle their state
+                $('.accordion .collapse').collapse('hide');
+
+                // Scroll back to the top of the page
+                if (buttonElement) {
+                    document.documentElement.scrollTop = 0;
+                }
+            }
+
+            // Folder path check logic (generalized for multiple inputs)
+            function checkFolderPath(inputId, feedbackId) {
+                var input = document.getElementById(inputId).value.trim();
+                // Remove leading/trailing single or double quotes
+                input = input.replace(/^['"]+|['"]+$/g, "");
+                var feedback = document.getElementById(feedbackId);
+                var windowsPattern = /^[a-zA-Z]:\\(?:[^\\\/:*?"<>|\r\n]+\\)*[^\\\/:*?"<>|\r\n]*$/;
+                var macPattern = /^\/Users\/[^\/]+(?:\/[^\/]+)*\/[^\/]+$/;
+                // Regex for cloud URLs (SharePoint, OneDrive, Google Drive, Dropbox, etc.)
+                var cloudPattern = /^(https?:\/\/)?([a-zA-Z0-9\-]+\.)?(sharepoint\.com|onedrive\.live\.com|drive\.google\.com|dropbox\.com|box\.com|icloud\.com|regis365-my\.sharepoint\.com)\/.+$/i;
+                if (windowsPattern.test(input)) {
+                    feedback.innerHTML = '<span style="color:green;">Looks like a valid Windows folder path!</span>';
+                } else if (macPattern.test(input)) {
+                    feedback.innerHTML = '<span style="color:green;">Looks like a valid Mac folder path!</span>';
+                } else if (cloudPattern.test(input)) {
+                    feedback.innerHTML = '<span style="color:green;">Looks like a valid cloud storage link!</span>';
+                } else if (input.length === 0) {
+                    feedback.innerHTML = '';
+                } else {
+                    feedback.innerHTML = '<span style="color:red;">This does not look like a typical Windows, Mac, or cloud storage path. Please double-check your entry.</span>';
+                }
+            }
+            function generateFileName() {
+                var first = document.getElementById('firstNameInput').value.trim();
+                var last = document.getElementById('lastNamesInput').value.trim();
+                if (!first || !last) {
+                    document.getElementById('generatedFileName').innerHTML = '<span style="color:red;">Please enter both your first name and last name(s).</span>';
+                    return;
+                }
+                // Remove spaces and special chars except hyphens/underscores from last names
+                var safeLast = last.replace(/[^a-zA-Z0-9_\-]/g, '');
+                var safeFirst = first.replace(/[^a-zA-Z0-9_\-]/g, '');
+                var fileName = `FYE250_TechLearning2.5_${safeLast}_${safeFirst}`;
+                document.getElementById('generatedFileName').textContent = fileName;
+            }
+        </script>
+    </p>
+
+    <!-- #region lcoal_js -->
+    <p>
+        <script
+            src="..\HTML Pages\Brightspace_HTML_Template\_assets\thirdpartylib\jquery\jquery-3.3.1.slim.min.js"></script>
+        <script src="..\HTML Pages\Brightspace_HTML_Template\_assets\thirdpartylib\popper-js\popper.min.js"></script>
+        <script
+            src="..\HTML Pages\Brightspace_HTML_Template\_assets\thirdpartylib\bootstrap-4.3.1\js\bootstrap.min.js"></script>
+    </p>
+    <p>
+        <script src="..\HTML Pages\Brightspace_HTML_Template\_assets\js\scripts.min.js"></script>
+    </p>
+    <!-- #endregion -->
+</body>
+
+</html>

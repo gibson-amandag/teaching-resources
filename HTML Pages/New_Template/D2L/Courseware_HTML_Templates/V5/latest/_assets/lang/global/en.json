@@ -1,0 +1,156 @@
+{
+    "accordions": {
+        "instructionText": "Select each item to learn more.",
+        "openAllPanels": "Open All Panels",
+        "closeAllPanels": "Close All Panels"
+    },
+    "buttons": {
+        "checkAnswer": "Check Answer",
+        "copyCode": "Copy Code",
+        "copyCodeCopied": "Code Copied",
+        "learnMore": "Learn More",
+        "continueLearning": "Continue Learning",
+        "revealCode": "Reveal Code" 
+    },
+    "clickandreveal": {
+        "instructionText": "Select to learn more.",
+        "buttonText": "Learn More"
+    },
+    "dialogs": {
+        "close": "Close"
+    },
+    "fillabletable": {
+        "placeholder": "Type here...",
+        "download": "Download"
+    },
+    "flipcards": {
+        "instructionText": "Select each item to learn more.",
+        "flipText": "Flip"
+    },
+    "lists": {
+        "step": "Step"
+    },
+    "tabs": {
+        "instructionText": "Select each item to learn more."
+    },
+    "tooltips": {
+        "newWindowTab": "opens in a new window/tab",
+        "downloadFile": "download file"
+    },
+    "interactives": {
+        "resetActivity": "Reset Activity",
+        "thisOrThat": {
+            "instructionText": "For each of the following pairs, select the best answer:",
+            "optionText": {
+                "thisText": "This",
+                "thatText": "That"
+            }
+        },
+        "branching": {
+            "instructionText": "For each of the following scenarios, select the best answer:",
+            "nav": {
+                "back": "Back",
+                "hint": "Hint"
+            },
+            "scoreText": "[[S]] out of [[T]]"
+        },
+        "quiz": {
+            "instructionText": "Choose the most appropriate response(s) for the question below. Question types may include: true/false, multiple choice, select all that apply, and fill in the blanks. For keyboard users, use the tab button to move through options. Check boxes and buttons can be pressed using the space or the enter key.",
+            "mcInstructionText": "Choose the most appropriate response.",
+            "msInstructionText": "Select all that apply.",
+            "fitbInstructionText": "Fill in the blank(s) with the correct answer. Answers may be more than one word. Answers are not case sensitive.",
+            "mathInstructionText": "Fill in the blank(s) with the correct answer. Answers will be in a numeric format.",
+            "buttons": {
+                "start": "Start Activity",
+                "hint": "Hint",
+                "previous": "Previous",
+                "checkAnswer": "Check Answer",
+                "next": "Continue",
+                "reset": "Reset Activity"
+            },
+            "questionHeader": "Question ",
+            "scoreText": [
+                "You scored ",
+                " of a possible ",
+                " on this question."
+            ],
+            "feedbackHeader": "Feedback:"
+        },
+        "matching": {
+            "instructionText": "Sort each item into the appropriate category by dragging the option into the dropzone (computer users) or by selecting the option and then selecting the dropzone (users on smaller screens or mobile). For keyboard only users, use the tab key to select an option from the list and use the enter key to select it. Use tab again to select the correct dropzone and then hit the enter key to place the option in that dropzone. Select an option and hit the delete key to return it to its original position. Use the \"Check Answers\" button to get your results.",
+            "buttons": {
+                "start": "Start Activity",
+                "reset": "Reset Activity",
+                "checkAnswer": "Check Answer",
+                "continue": "Continue"
+            },
+            "scoreText": [
+                "You scored "
+            ],
+            "feedback": "Feedback"
+        },
+        "relationshipMatrix": {
+            "instructionText": "In this activity, you are presented with an activity grid. Click on the boxes provided to indicate that a column option applies to the row item. If it does not apply, leave the box blank. When you’ve completed the activity, press “Continue” to continue. Keyboard users can use the tab key to navigate through the table. Checkboxes and buttons can be pressed using the space or the enter key.",
+            "buttons": {
+                "start": "Start Activity",
+                "reset": "Reset Activity",
+                "checkAnswer": "Check Answer",
+                "continue": "Continue"
+            },
+            "feedback": {
+                "correct": "Your answer was correct.",
+                "incorrect": "Your answer was incorrect."
+            },
+            "headings": {
+                "userAnswer": "User Answer",
+                "correctAnswer": "Correct Answer"
+            }
+        },
+        "socratic": {
+            "buttons": {
+                "submit": "Submit Answer",
+                "submitted": "Submitted",
+                "download": "Download Report"
+            }
+        },
+        "tapMatch": {
+            "instructionText": "Match the cards.",
+            "modal": {
+                "title": "Try Again!",
+                "text": "Not quite! Try again."
+            },
+            "buttons": {
+                "start": "Start Activity",
+                "reset": "Reset Activity",
+                "continue": "Continue"
+            }
+        },
+        "zapMatch": {
+            "instructionText": "Match the items in row one with the items in row two.",
+            "firstRowError": {
+                "title": "Error",
+                "message": "Please select a category from the first row before selecting items in the second row."
+            },
+            "feedback": {
+                "title": "Feedback"
+            },
+            "buttons": {
+                "reset": "Reset Activity"
+            }
+        },
+        "hotspot": {
+            "instructionText": "Click or tab to each hotspot and select it by clicking or hitting the enter key. Some hotspots may provide additional content or ask follow-up questions.",
+            "buttons": {
+                "start": "Start Activity",
+                "reset": "Reset Activity",
+                "checkAnswer": "Check Answer",
+                "continue": "Continue"
+            },
+            "viewed": "Hotspots Viewed"
+        }
+    },
+    "video": {
+        "youtube": "Watch on YouTube",
+        "vimeo": "Watch on Vimeo"
+    }
+}

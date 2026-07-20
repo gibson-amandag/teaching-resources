@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- #region local -->
+    <link rel="stylesheet"
+        href="..\HTML Pages\Brightspace_HTML_Template\_assets\thirdpartylib\bootstrap-4.3.1\css\bootstrap.min.css">
+    <link rel="stylesheet"
+        href="..\HTML Pages\Brightspace_HTML_Template\_assets\thirdpartylib\fontawesome-free-5.9.0-web\css\all.min.css">
+    <link rel="stylesheet" href="..\HTML Pages\Brightspace_HTML_Template\_assets\css\styles.min.css">
+    <link rel="stylesheet" href="..\HTML Pages\Brightspace_HTML_Template\_assets\css\custom.css">
+    <link rel="stylesheet" href="..\styles.css?random=076">
+    <!-- #endregion-->
+
+
+    <!-- <script src="https://kit.fontawesome.com/6c3b992de1.js" crossorigin="anonymous"></script> -->
+    <title>Citing with Zotero</title>
+    <link rel="stylesheet" href="https://s.brightspace.com/lib/fonts/0.6.1/fonts.css">
+    <script src="https://templates.lcs.brightspace.com/lib/assets/js/scripts.min.js" defer=""></script>
+    <style>
+        ul li,
+        li {
+            padding-bottom: 0rem;
+        }
+
+        h2,
+        .h2,
+        h3,
+        .h3,
+        h4,
+        .h4,
+        h5,
+        .h5,
+        h6,
+        .h6 {
+            text-align: left;
+        }
+
+        .mobile-label {
+            display: inline;
+            font-weight: bold;
+        }
+
+        @media (min-width: 992px) {
+
+            /* Larger than medium screens */
+            .mobile-label {
+                display: none;
+            }
+        }
+
+        /* Activity and Question styles */
+        .activity {
+            background-color: #e6f7ff;
+            border-left: 5px solid #1890ff;
+            padding: 1em;
+            margin: 1.5em 0;
+            border-radius: 4px;
+        }
+
+        .task {
+            /* background-color: #fffbe6;
+            border-left: 5px solid #ffc107; */
+            padding: 1em 1em 1em 2.5em;
+            margin: 1em 0 1em 1.5em;
+            border-radius: 4px;
+            position: relative;
+        }
+
+        .task::before {
+            content: "📋";
+            position: absolute;
+            left: 0.5em;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 1.5em;
+        }
+
+        .question {
+            background-color: #f5c9f0;
+            border-left: 5px solid #A02B93;
+            padding: 0.75em 1em;
+            margin: 1em 0;
+            border-radius: 4px;
+        }
+
+        .example {
+            background-color: #f0f0f0;
+            border: 2px solid #cccccc;
+            padding: 1em;
+            margin: 1.5em 0;
+            border-radius: 4px;
+        }
+
+        .important {
+            color: #DB2925;
+        }
+
+        .store-link {
+            height: 40px;
+            margin: 0.5em;
+        }
+
+        ul.square-box {
+            list-style-type: "\2610   ";
+        }
+    </style>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/luxon/3.5.0/luxon.min.js"
+        integrity="sha512-SN7iwxiJt9nFKiLayg3NjLItXPwRfBr4SQSIugMeBFrD4lIFJe1Z/exkTZYAg3Ul+AfZEGws2PQ+xSoaWfxRQQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</head>
+
+<body>
+    <div class="container-fluid" id="content">
+        <nav aria-label="Table of Contents" class="mb-4">
+            <h2 id="table-of-contents">Table of Contents</h2>
+            <ul id="toc-list">
+                <!-- TOC will be generated here -->
+            </ul>
+        </nav>
+        <div class="text-center"><button class="btn btn-primary" onclick="openAllAccordions()">Click here to expand all
+                sections</button><button class="btn btn-primary" onclick="closeAllAccordions()">Click here to close all
+                sections</button></div>
+        <h1>Citing with Zotero</h1>
+        <p><em>Device info: These are tasks that you should complete on a desktop, laptop, or tablet, not on a
+                phone. Talk with Dr. Gibson if you don't have easy access to one of these devices.
+                There are instructions written for Windows, Mac, and iPads. If you have another tablet or ChromeBook and
+                are having trouble figuring out the steps on your device, please reach out to Dr. Gibson for help.
+            </em></p>
+
+        <h2 id="learning-citing">Learn how to cite with Zotero</h2>
+
+        <p>Navigate to the section that best describes your device. If you don't see your device listed, go to the
+            Zotero Web Library section</p>
+
+        <div class="accordion">
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">Using Zotero with Microsoft Word on Windows or Mac
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <p>
+                            <a href="https://youtu.be/2WRpbzA6bLE?si=rIY6uzh0R649OgGj" target="_blank"
+                                rel="noopener noreferrer">Zotero and Microsoft Word: George Mason University
+                                Libraries</a>
+                        </p>
+                        <iframe width="560" height="315"
+                            src="https://www.youtube.com/embed/2WRpbzA6bLE?si=cb4Z6T6t17hEmwW8"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        <p>For these steps to work, you must open the Zotero desktop application</p>
+                        <ol>
+                            <li>Open the Zotero desktop application</li>
+                            <li>Click on the "Zotero" tab in the Microsoft Word ribbon</li>
+                            <li>Click on "Document Preferences" to select the correct citation style for your document
+                            </li>
+                            <li>Add in-text citations
+                                <ul>
+                                    <li>Navigate to the spot in your text where you want to place the in-text citation
+                                    </li>
+                                    <li>Click on "Add/Edit Citation" to open up the red bar that connects with your
+                                        Zotero library.</li>
+                                    <li>Search for a source in the red bar to add its citation directly to your document
+                                    </li>
+                                    <li>You can add multiple citations in one location</li>
+                                </ul>
+                            </li>
+                            <li>
+                                Add a bibliography
+                                <ul>
+                                    <li>Navigate to the "References" or "Bibliography" section of your document</li>
+                                    <li>Click on "Add/Edit Bibliography"</li>
+                                    <li>You only have to add this once. Even if you add or change your in-text
+                                        citations, the bibliography will update automatically</li>
+                                </ul>
+                            </li>
+                        </ol>
+                        <p><img src="images/zotero_word_screenshot.png"
+                                alt="Screenshot of the zotero menu in Word, with the steps above numbered"></p>
+                        <p>For more information about using the Word plugin, see <a
+                                href="https://www.zotero.org/support/word_processor_plugin_usage" target="_blank"
+                                rel="noopener noreferrer">Zotero Support</a></p>
+                        <p><em>These steps were adapted from the George Mason University Libraries <a
+                                    href="https://library.gmu.edu/sites/default/files/common/tutorials/PDF-tutorials/zotero_quick_guide_accessible.pdf"
+                                    target="_blank" rel="noopener noreferrer">Quick Start Guide</a>, licensed under a
+                                Creative Commons Attribution 4.0 International License</em> <img style="width: 50px;"
+                                src="images/attribution_license.png"
+                                alt="Creative Commons Attribution 4.0 International License"></p>
+                    </div>
+                </div>
+            </div>
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">Using Zotero with Google Docs on Windows or Mac
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <p><a href="https://youtu.be/uYkwk3bQTuU?si=pN7a2RETPthGIzGc" target="_blank"
+                                rel="noopener noreferrer">
+                                Zotero- In-text citations & references - Google Docs</a></p>
+                        <iframe width="560" height="315"
+                            src="https://www.youtube.com/embed/uYkwk3bQTuU?si=25QaiZMF8FYkvvxq"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+                        <p>The first time that you use the Zotero plugin in Google Docs, it will ask you to link a
+                            Google account, and to give Zotero permission to edit your documents</p>
+
+                        <p>For these steps to work, you must open the Zotero desktop application</p>
+                        <ol>
+                            <li>Open the Zotero desktop application</li>
+                            <li>Click on the "Zotero" option in the menu</li>
+                            <li>Click on "Document Preferences" to select the correct citation style for your document
+                                <br />
+                                <img style="max-width: 400px;" src="images/GoogleDocs_Zotero_Preferences.png"
+                                    alt="Screenshot of the Zotero menu in Google docs, with Document Preferences highlighted">
+                            </li>
+                            <li>Add in-text citations
+                                <ul>
+                                    <li>Navigate to the spot in your text where you want to place the in-text citation
+                                    </li>
+                                    <li>Click on "Add/Edit Citation" in the Zotero menu, or click on the "Z" icon to
+                                        open up the red bar that connects with your
+                                        Zotero library
+                                        <br />
+                                        <img style="max-width: 400px;" src="images/GoogleDocs_AddCitation.png"
+                                            alt="Screenshot of the Zotero menu in Google docs, with Add/Edit Citation highlighted">
+                                    </li>
+                                    <li>Search for a source in the red bar to add its citation directly to your document
+                                    </li>
+                                    <li>You can add multiple citations in one location</li>
+                                </ul>
+                            </li>
+                            <li>
+                                Add a bibliography
+                                <ul>
+                                    <li>Navigate to the "References" or "Bibliography" section of your document</li>
+                                    <li>Click on "Add/Edit Bibliography" from the Zotero menu</li>
+                                    <li>You only have to add this once. Even if you add or change your in-text
+                                        citations, the bibliography will update automatically</li>
+                                </ul>
+                            </li>
+                        </ol>
+
+                        <p><strong>Exporting to PDF:</strong></p>
+                        <p>When you export your document to a PDF, you will get a warning about unlinking your citations
+                            from Zotero. This will convert them to text. Do not do this in your primary file,
+                            particularly while you are still in the drafting process. Make a copy (add a date to the
+                            file) and then unlink that copy. The PDF with the Zotero citations linked is also okay for
+                            your work in-progress, printed for class, or submitted to WorldClass</p>
+
+                        <!-- <details>
+                            <summary>For a detailed view of Zotero in Google Docs, view video tutorial</summary>
+                            <p><a href="https://youtu.be/LvfFexaP8OY?si=v1aV3BEWF2OTV7iU" target="_blank"
+                                    rel="noopener noreferrer">
+                                    How To Cite With Zotero In Google Docs | Write Your Paper in Google Docs with
+                                    Zotero</a></p>
+                            <iframe width="560" height="315"
+                                src="https://www.youtube.com/embed/LvfFexaP8OY?si=4712jNCD7RGdJaPM"
+                                title="YouTube video player" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </details> -->
+                        <p><strong>Additional Guides:</strong></p>
+                        <p>For another guide of Zotero in Google Docs, see <a
+                                href="https://libguides.northwestern.edu/zotero/google" target="_blank"
+                                rel="noopener noreferrer">Northwestern University Library Guide</a></p>
+                        <p>For more information about using Zotero in Google Docs, see <a
+                                href="https://www.zotero.org/support/google_docs" target="_blank"
+                                rel="noopener noreferrer">Zotero Support</a></p>
+                        <p><em>If you don't see the Zotero menu in Google Docs, make sure that you've got both the
+                                Zotero
+                                desktop and Zotero Connector installed. If that doesn't work, this video shows how to
+                                make
+                                sure it's enabled in settings: <a href="https://www.youtube.com/watch?v=bp1v0w7E7Mk"
+                                    target="_blank"
+                                    rel="noopener noreferrer">https://www.youtube.com/watch?v=bp1v0w7E7Mk</a></em></p>
+                    </div>
+                </div>
+            </div>
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">Chromebook & Zotero Web Library
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <p>Unless you download the Zotero desktop application with Linux on Chromebook (<a
+                                href="https://www.zotero.org/support/kb/installing_on_a_chromebook" target="_blank"
+                                rel="noopener noreferrer">Zotero Support</a>), you will need to follow the steps for
+                            manually copying from your library below. This is because the Google Docs extension requires
+                            the desktop application to function.</p>
+                        <p>Whether you're using a Chromebook or otherwise need to use the Zotero Web Library, you can
+                            follow the steps below to manually copy citations</p>
+                        <p><a href="https://youtu.be/JS2hmbwsLRY?si=cfzNchbU-qfptdjF" target="_blank"
+                                rel="noopener noreferrer">Zotero for Chromebook</a></p>
+                        <iframe width="560" height="315"
+                            src="https://www.youtube.com/embed/JS2hmbwsLRY?si=cfzNchbU-qfptdjF"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        <p>If you're manually copying the citations, I do not recommend using a numbered in-text
+                            citation style, as this will be difficult to manage. Use something like MLA or APA that uses
+                            the authors in-text</p>
+                        <h4>In-text citations</h4>
+                        <ul>
+                            <li>Select the items (use <code>Ctrl</code> or <code>Cmd</code> to select multiple items) from your library that you want to cite
+                            <li>Click the "Create Citation" button
+                                <img style="max-width: 150px;" src="images/WebLibrary_CopyCitation.png" alt="Screenshot of Web Library with the Create Citation button highlighted">
+                            </li>
+                            <li>Select the Citation Style from the dropdown menu (if unsure, use American Psychological Association, 7th edition)</li>
+                            <li>Click the "Copy Citation" button</li>
+                            <li>Go to your document and paste the in-text citation</li>
+                        </ul>
+                        <h4>Bibliography</h4>
+                        <ul>
+                            <li>Select the items (use <code>Ctrl</code> or <code>Cmd</code> to select multiple items) from your library that you want to cite</li>
+                            <li>Click the "Create Bibliography" button
+                                <img style="max-width: 150px;" src="images/WebLibrary_BibliographyButton.png" alt="Screenshot of Web Library with the Create Bibliography button highlighted">
+                            </li>
+                            <li>Select the Citation Style from the dropdown menu (if unsure, use American Psychological Association, 7th edition)</li>
+                            <li>Click and select "Copy to Clipboard" button</li>
+                            <li>Go to your document and paste the bibliography</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">Manually copying citations through the Zotero Desktop Library
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <p><a href="https://youtu.be/JZTH_UHz7O8?si=UpY09qwaiuAU-UAX" target="_blank"
+                                rel="noopener noreferrer">George Mason University Libraries: Exporting Citations</a></p>
+                        <iframe width="560" height="315"
+                            src="https://www.youtube.com/embed/JZTH_UHz7O8?si=vNH_VR6gjNaip6ri"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        <p>If you're manually copying the citations, I do not recommend using a numbered in-text
+                            citation style, as this will be difficult to manage. Use something like MLA or APA that uses
+                            the authors in-text</p>
+                        <h4>In-text citations</h4>
+                        <ul>
+                            <li>Set "Quick Copy" to preferred citation style (use American Psychological Association,
+                                7th edition if you're not sure what to use)
+                                <ul>
+                                    <li>Open the Zotero Settings</li>
+                                    <li>Navigate to the "Export" tab</li>
+                                    <li>Select your preferred citation style for Quick Copy item format</li>
+                                </ul>
+                            </li>
+                            <li>Select the items (use <code>Ctrl</code> or <code>Cmd</code> to select multiple items)
+                                from your Desktop library that you want to include in your bibliography</li>
+                            <li>Click on the "Edit" menu for Zotero, and select "Copy Citation"</li>
+                            <li>Go to your document and paste the copied in-text citations</li>
+                        </ul>
+                        <h4>Bibliography</h4>
+                        <p>You can follow these steps when selecting multiple items at once. Any of the following
+                            options work</p>
+                        <p><em>By right-clicking</em></p>
+                        <ul>
+                            <li>Select the items (use <code>Ctrl</code> or <code>Cmd</code> to select multiple items)
+                                from your Desktop library that you want to include in your bibliography</li>
+                            <li>Right-click on the items, then select "Create Bibliography from Item..."</li>
+                            <li>Select "Copy to Clipboard" and then "OK"</li>
+                            <li>Go to your document and paste the copied citations</li>
+                        </ul>
+                        <p><em>From the menu</em></p>
+                        <ul>
+                            <li>Set "Quick Copy" to preferred citation style (use American Psychological Association,
+                                7th edition if you're not sure what to use)
+                                <ul>
+                                    <li><em>If you did this above, you don't need to do it again</em></li>
+                                    <li>Open the Zotero Settings</li>
+                                    <li>Navigate to the "Export" tab</li>
+                                    <li>Select your preferred citation style for Quick Copy item format</li>
+                                </ul>
+                            </li>
+                            <li>Select the items (use <code>Ctrl</code> or <code>Cmd</code> to select multiple items)
+                                from your Desktop library that you want to include in your bibliography</li>
+                            <li>Click on the "Edit" menu for Zotero, and select "Copy Bibliography"</li>
+                            <li>Go to your document and paste the copied citations</li>
+                        </ul>
+                        <p><em>Drag the item(s)</em></p>
+                        <ul>
+                            <li>Select the items (use <code>Ctrl</code> or <code>Cmd</code> to select multiple items)
+                                from your Desktop library that you want to include in your bibliography</li>
+                            <li>Drag the selected items from the Zotero window to your document</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="card"><!-- add ID here if want to link within page -->
+                <div class="card-header">
+                    <h2 class="card-title">Manually copying citations through Zotero on Mobile
+                    </h2>
+                </div>
+                <div class="collapse show">
+                    <div class="card-body">
+                        <h4>Set citation style</h4>
+                        <p>Before copying the citations, set your citation style to your preferred formate. If you aren't sure what to use, choose American Psychological Association, 7th edition</p>
+                        <ul>
+                            <li>Click the "Back" button until you see the settings gear in the left panel</li>
+                            <li>Click on the "Settings" gear</li>
+                            <li>Go to "Quick Copy" and set the Default Format</li>
+                        </ul>
+                        <h4>In-text citations</h4>
+                        <ul>
+                            <li>Navigate to your Zotero library</li>
+                            <li>Long-hold on the item that you want to cite</li>
+                            <li>Click "Copy Citation"
+                                <br><img style="max-width: 400px;" src="images/Zotero_iOS_Citation.png" alt="Screenshot of Zotero iOS app, with an item held to show the popup menu with Copy Citation">
+                            </li>
+                            <li>Click "Copy"</li>
+                            <li>Go to your document and paste the copied citation</li>
+                        </ul>
+                        <h4>Bibliography</h4>
+                        <p>You can follow the same steps as above to create a bibliography entry, but instead of clicking "Copy Citation," click "Copy Bibliography"</p>
+                        <p>OR, you can generate a bibliography for an entire collection
+                            <br><em>In this case, make sure that you have actually cited all of the items in the collection in your research paper. You may want to make a special collection just for your research paper (items can be in multiple collections)</em>
+                        </p>
+                        <ul>
+                            <li>Long-hold on the collection that you want to cite</li>
+                            <li>Click "Create Bibliography from Collection"
+                                <br><img style="max-width: 400px;" src="images/Zotero_iOS_Bibliography.png" alt="Screenshot of Zotero iOS app, with a collection held to show the popup menu with Copy Bibliography">
+                            </li>
+                            <li>Choose your citation style</li>
+                            <li>Choose "Bibliography" for output mode</li>
+                            <li>Choose "Copy to Clipboard"</li>
+                            <li>Click "Done"</li>
+                            <li>Go to your document and paste the copied bibliography</li>
+                        </ul>
+                        <p><em>For more screenshots see: <a href="https://libanswers.memphis.edu/faq/409334#Mobile_App" target="_blank" rel="noopener noreferrer">The University of Memphis Library Q&A</a></em></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <p>Note: For all of the methods above, you can omit the author and add page numbers when needed based on the claims you make in the text</p>
+
+        <div id="references">
+            <h2 id="references-section">References</h2>
+            <p>The following libguides and references were used to help create these instructions, and/or are good
+                additional support resources</p>
+            <ul>
+                <li>Zotero Support: <a href="https://www.zotero.org/support/" target="_blank"
+                        rel="noopener noreferrer">https://www.zotero.org/support/</a>
+                    <ul>
+                        <li>Quick Start Guide: <a href="https://www.zotero.org/support/quick_start_guide"
+                                target="_blank"
+                                rel="noopener noreferrer">https://www.zotero.org/support/quick_start_guide</a></li>
+                    </ul>
+                </li>
+                <li>George Mason University:
+                    <ul>
+                        <li>YouTube Playlist: <a
+                                href="https://youtube.com/playlist?list=PLe9qOhmuk5R_TRtR7u1urj8DFksB1pODn&si=OAcfhGI1Lldym6o-"
+                                target="_blank"
+                                rel="noopener noreferrer">https://youtube.com/playlist?list=PLe9qOhmuk5R_TRtR7u1urj8DFksB1pODn&si=OAcfhGI1Lldym6o-</a>
+                        </li>
+                        <li>Quick Guide: <a
+                                href="http://library.gmu.edu/sites/default/files/common/tutorials/PDF-tutorials/zotero_quick_guide_accessible.pdf"
+                                target="_blank"
+                                rel="noopener noreferrer">http://library.gmu.edu/sites/default/files/common/tutorials/PDF-tutorials/zotero_quick_guide_accessible.pdf</a>
+                        </li>
+                    </ul>
+                </li>
+                <li><a href="https://libguides.northwestern.edu/zotero" target="_blank" rel="noopener noreferrer">Northwestern University Libraries: Zotero</a></li>
+                <li><a href="https://guides.lib.uw.edu/hsl/zotero" target="_blank" rel="noopener noreferrer">University of Washington Health Sciences Library: Zotero</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <p>
+        <script>
+            document.addEventListener('DOMContentLoaded', function () {
+                // Add "Back to Table of Contents" link before each h2 or h3 (except the TOC itself and card titles)
+                var tocId = "table-of-contents";
+                // Add id to the TOC heading if not present
+                var tocHeading = document.querySelector('nav h2');
+                if (tocHeading && !tocHeading.id) {
+                    tocHeading.id = tocId;
+                }
+                // For each h2/h3 except the TOC heading and card titles, add a link before it
+                var headings = document.querySelectorAll('h2, h3');
+                headings.forEach(function (heading, idx) {
+                    // Skip if this heading is the TOC or is inside a card-title
+                    if (
+                        heading.id !== tocId &&
+                        !(heading.classList.contains('card-title') || (heading.parentElement && heading.parentElement.classList.contains('card-title')))
+                    ) {
+                        // Skip if previous sibling is an h2
+                        var prevElement = heading.previousElementSibling;
+                        if (prevElement && prevElement.tagName === 'H2') {
+                            return;
+                        }
+
+                        var link = document.createElement('a');
+                        link.href = '#' + tocId;
+                        link.className = 'back-to-toc';
+                        link.style = 'display:block; font-size:0.9em; margin-bottom:0.2em;';
+                        link.innerHTML = '<i class="fas fa-arrow-up"></i> Back to Table of Contents';
+                        heading.parentNode.insertBefore(link, heading);
+                    }
+                });
+
+                // --- TOC generation ---
+                // Only include h2/h3 not in card-title and not the TOC itself
+                var tocList = document.getElementById('toc-list');
+                var tocHeadings = Array.from(document.querySelectorAll('h2, h3')).filter(function (heading) {
+                    return (
+                        heading.id &&
+                        heading.id !== tocId &&
+                        !heading.classList.contains('card-title') &&
+                        !(heading.parentElement && heading.parentElement.classList.contains('card-title'))
+                    );
+                });
+                tocHeadings.forEach(function (heading) {
+                    var li = document.createElement('li');
+                    if (heading.tagName === 'H3') {
+                        li.style.marginLeft = '1.5em';
+                        li.style.fontSize = '0.95em';
+                    }
+                    var a = document.createElement('a');
+                    a.href = '#' + heading.id;
+                    a.textContent = heading.textContent.replace(/^\s*Task:\s*/i, ''); // Remove "Task:" prefix for clarity
+                    li.appendChild(a);
+                    tocList.appendChild(li);
+                });
+            });
+        </script>
+        <script>
+            function toggleAllAccordions() {
+                // Get the button element to scroll back to it
+                var buttonElement = document.querySelector('.btn.btn-primary');
+
+                // Get all accordion items and toggle their state
+                $('.accordion .collapse').collapse('toggle');
+
+                // Scroll back to the top of the page
+                if (buttonElement) {
+                    document.documentElement.scrollTop = 0;
+                }
+            }
+            function openAllAccordions() {
+                // Get the button element to scroll back to it
+                var buttonElement = document.querySelector('.btn.btn-primary');
+
+                // Get all accordion items and toggle their state
+                $('.accordion .collapse').collapse('show');
+
+                // Scroll back to the top of the page
+                if (buttonElement) {
+                    document.documentElement.scrollTop = 0;
+                }
+            }
+            function closeAllAccordions() {
+                // Get the button element to scroll back to it
+                var buttonElement = document.querySelector('.btn.btn-primary');
+
+                // Get all accordion items and toggle their state
+                $('.accordion .collapse').collapse('hide');
+
+                // Scroll back to the top of the page
+                if (buttonElement) {
+                    document.documentElement.scrollTop = 0;
+                }
+            }
+
+            // Folder path check logic (generalized for multiple inputs)
+            function checkFolderPath(inputId, feedbackId) {
+                var input = document.getElementById(inputId).value.trim();
+                // Remove leading/trailing single or double quotes
+                input = input.replace(/^['"]+|['"]+$/g, "");
+                var feedback = document.getElementById(feedbackId);
+                var windowsPattern = /^[a-zA-Z]:\\(?:[^\\\/:*?"<>|\r\n]+\\)*[^\\\/:*?"<>|\r\n]*$/;
+                var macPattern = /^\/Users\/[^\/]+(?:\/[^\/]+)*\/[^\/]+$/;
+                // Regex for cloud URLs (SharePoint, OneDrive, Google Drive, Dropbox, etc.)
+                var cloudPattern = /^(https?:\/\/)?([a-zA-Z0-9\-]+\.)?(sharepoint\.com|onedrive\.live\.com|drive\.google\.com|dropbox\.com|box\.com|icloud\.com|regis365-my\.sharepoint\.com)\/.+$/i;
+                if (windowsPattern.test(input)) {
+                    feedback.innerHTML = '<span style="color:green;">Looks like a valid Windows folder path!</span>';
+                } else if (macPattern.test(input)) {
+                    feedback.innerHTML = '<span style="color:green;">Looks like a valid Mac folder path!</span>';
+                } else if (cloudPattern.test(input)) {
+                    feedback.innerHTML = '<span style="color:green;">Looks like a valid cloud storage link!</span>';
+                } else if (input.length === 0) {
+                    feedback.innerHTML = '';
+                } else {
+                    feedback.innerHTML = '<span style="color:red;">This does not look like a typical Windows, Mac, or cloud storage path. Please double-check your entry.</span>';
+                }
+            }
+            function generateFileName() {
+                var first = document.getElementById('firstNameInput').value.trim();
+                var last = document.getElementById('lastNamesInput').value.trim();
+                if (!first || !last) {
+                    document.getElementById('generatedFileName').innerHTML = '<span style="color:red;">Please enter both your first name and last name(s).</span>';
+                    return;
+                }
+                // Remove spaces and special chars except hyphens/underscores from last names
+                var safeLast = last.replace(/[^a-zA-Z0-9_\-]/g, '');
+                var safeFirst = first.replace(/[^a-zA-Z0-9_\-]/g, '');
+                var fileName = `FYE250_TechLearning2.5_${safeLast}_${safeFirst}`;
+                document.getElementById('generatedFileName').textContent = fileName;
+            }
+        </script>
+    </p>
+
+    <!-- #region lcoal_js -->
+    <p>
+        <script
+            src="..\HTML Pages\Brightspace_HTML_Template\_assets\thirdpartylib\jquery\jquery-3.3.1.slim.min.js"></script>
+        <script src="..\HTML Pages\Brightspace_HTML_Template\_assets\thirdpartylib\popper-js\popper.min.js"></script>
+        <script
+            src="..\HTML Pages\Brightspace_HTML_Template\_assets\thirdpartylib\bootstrap-4.3.1\js\bootstrap.min.js"></script>
+    </p>
+    <p>
+        <script src="..\HTML Pages\Brightspace_HTML_Template\_assets\js\scripts.min.js"></script>
+    </p>
+    <!-- #endregion -->
+</body>
+
+</html>
